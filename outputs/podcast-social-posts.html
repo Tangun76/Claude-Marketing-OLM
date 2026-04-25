@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Posts — Grant Cardone x Ryan Pineda Podcast</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f7f5f2;
+            color: #2c2824;
+            line-height: 1.6;
+        }
+
+        /* ── Header ── */
+        .header {
+            background: #1a1714;
+            color: #f7f5f2;
+            padding: 60px 40px 50px;
+            text-align: center;
+        }
+
+        .header-label {
+            font-family: 'Inter', sans-serif;
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #a09889;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 300;
+            font-size: 42px;
+            line-height: 1.2;
+            max-width: 700px;
+            margin: 0 auto 12px;
+            color: #f7f5f2;
+        }
+
+        .header h1 em {
+            font-style: italic;
+            font-weight: 400;
+        }
+
+        .header-subtitle {
+            font-family: 'Inter', sans-serif;
+            font-size: 13px;
+            font-weight: 300;
+            color: #a09889;
+            letter-spacing: 0.5px;
+        }
+
+        /* ── Podcast Source Section ── */
+        .source-section {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 40px;
+        }
+
+        .source-card {
+            background: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.04);
+        }
+
+        .source-card a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .thumbnail-wrapper {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16/9;
+            overflow: hidden;
+        }
+
+        .thumbnail-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .play-overlay {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0,0,0,0.15);
+            transition: background 0.3s ease;
+        }
+
+        .play-overlay:hover {
+            background: rgba(0,0,0,0.25);
+        }
+
+        .play-btn {
+            width: 72px;
+            height: 72px;
+            background: rgba(255,255,255,0.95);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        }
+
+        .play-btn svg {
+            width: 24px;
+            height: 24px;
+            margin-left: 3px;
+            fill: #1a1714;
+        }
+
+        .source-info {
+            padding: 32px 36px 36px;
+        }
+
+        .source-label {
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: #a09889;
+            margin-bottom: 14px;
+        }
+
+        .source-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 26px;
+            font-weight: 400;
+            line-height: 1.3;
+            color: #1a1714;
+            margin-bottom: 20px;
+        }
+
+        .source-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 28px;
+            margin-bottom: 24px;
+        }
+
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .meta-label {
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #a09889;
+        }
+
+        .meta-value {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 20px;
+            font-weight: 500;
+            color: #1a1714;
+        }
+
+        .source-link {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #1a1714;
+            border-bottom: 1px solid #1a1714;
+            padding-bottom: 2px;
+            transition: color 0.2s, border-color 0.2s;
+        }
+
+        .source-link:hover {
+            color: #a09889;
+            border-color: #a09889;
+        }
+
+        /* ── Divider ── */
+        .section-divider {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        .section-divider hr {
+            border: none;
+            height: 1px;
+            background: #ddd6cc;
+        }
+
+        /* ── Posts Header ── */
+        .posts-header {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 50px 40px 10px;
+            text-align: center;
+        }
+
+        .posts-header h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 300;
+            font-size: 32px;
+            color: #1a1714;
+            margin-bottom: 8px;
+        }
+
+        .posts-header p {
+            font-size: 13px;
+            font-weight: 300;
+            color: #8a8078;
+            letter-spacing: 0.3px;
+        }
+
+        /* ── Post Cards ── */
+        .posts-grid {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 40px 80px;
+            display: flex;
+            flex-direction: column;
+            gap: 48px;
+        }
+
+        .post-card {
+            background: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.04);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 420px;
+        }
+
+        .post-card:nth-child(even) {
+            direction: rtl;
+        }
+
+        .post-card:nth-child(even) > * {
+            direction: ltr;
+        }
+
+        .post-image {
+            width: 100%;
+            height: 100%;
+            min-height: 420px;
+            overflow: hidden;
+        }
+
+        .post-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .post-content {
+            padding: 40px 36px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .post-number {
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: #a09889;
+            margin-bottom: 16px;
+        }
+
+        .post-headline {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-weight: 400;
+            line-height: 1.3;
+            color: #1a1714;
+            margin-bottom: 20px;
+        }
+
+        .post-headline em {
+            font-style: italic;
+            font-weight: 500;
+        }
+
+        .post-body {
+            font-size: 14px;
+            font-weight: 300;
+            line-height: 1.75;
+            color: #4a4540;
+            margin-bottom: 24px;
+        }
+
+        .post-tags {
+            font-size: 12px;
+            font-weight: 400;
+            color: #a09889;
+            letter-spacing: 0.3px;
+        }
+
+        .post-platform {
+            display: inline-block;
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #a09889;
+            border: 1px solid #ddd6cc;
+            border-radius: 20px;
+            padding: 5px 14px;
+            margin-top: 16px;
+        }
+
+        /* ── Footer ── */
+        .footer {
+            background: #1a1714;
+            color: #a09889;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .footer-brand {
+            font-family: 'Inter', sans-serif;
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #f7f5f2;
+            margin-bottom: 8px;
+        }
+
+        .footer p {
+            font-size: 12px;
+            font-weight: 300;
+            letter-spacing: 0.3px;
+        }
+
+        /* ── Responsive ── */
+        @media (max-width: 768px) {
+            .header { padding: 40px 24px 36px; }
+            .header h1 { font-size: 30px; }
+            .source-section { padding: 40px 20px; }
+            .source-info { padding: 24px; }
+            .source-meta { gap: 16px; }
+            .posts-grid { padding: 30px 20px 60px; }
+            .post-card {
+                grid-template-columns: 1fr;
+            }
+            .post-card:nth-child(even) {
+                direction: ltr;
+            }
+            .post-image { min-height: 300px; }
+            .post-content { padding: 28px 24px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ── Header ── -->
+    <div class="header">
+        <div class="header-label">Ellington Properties &mdash; Content Studio</div>
+        <h1>Five Posts from <em>One Conversation</em></h1>
+        <div class="header-subtitle">Social content derived from a high-impact real estate podcast</div>
+    </div>
+
+    <!-- ── Podcast Source ── -->
+    <div class="source-section">
+        <div class="source-card">
+            <a href="https://www.youtube.com/watch?v=3YENqzvBQz8" target="_blank" rel="noopener">
+                <div class="thumbnail-wrapper">
+                    <img src="podcast-thumbnail.jpg" alt="Podcast Thumbnail — Grant Cardone on Ryan Pineda's Wealthy Way Podcast">
+                    <div class="play-overlay">
+                        <div class="play-btn">
+                            <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <div class="source-info">
+                <div class="source-label">Source Podcast</div>
+                <div class="source-title">Once-In-A-Generation Change Is Happening In Real Estate &mdash; Grant Cardone Predictions</div>
+                <div class="source-meta">
+                    <div class="meta-item">
+                        <span class="meta-label">Channel</span>
+                        <span class="meta-value">Ryan Pineda</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Views</span>
+                        <span class="meta-value">140,495</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Likes</span>
+                        <span class="meta-value">1,800</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Comments</span>
+                        <span class="meta-value">426</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Duration</span>
+                        <span class="meta-value">1h 50m</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Published</span>
+                        <span class="meta-value">6 Feb 2026</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Subscribers</span>
+                        <span class="meta-value">419K</span>
+                    </div>
+                </div>
+                <a href="https://www.youtube.com/watch?v=3YENqzvBQz8" target="_blank" rel="noopener" class="source-link">Watch on YouTube</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── Divider ── -->
+    <div class="section-divider"><hr></div>
+
+    <!-- ── Posts Header ── -->
+    <div class="posts-header">
+        <h2>The Posts</h2>
+        <p>Five pieces of social content, each paired with an on-brand visual</p>
+    </div>
+
+    <!-- ── Posts ── -->
+    <div class="posts-grid">
+
+        <!-- Post 1 -->
+        <div class="post-card">
+            <div class="post-image">
+                <img src="post1-skyline.jpg" alt="Waterfront luxury development at golden hour">
+            </div>
+            <div class="post-content">
+                <div class="post-number">Post 01 of 05</div>
+                <div class="post-headline">A generational shift is <em>already underway</em></div>
+                <div class="post-body">
+                    Grant Cardone put it plainly on Ryan Pineda's podcast last week: we are moving toward a renter nation. Not because people stopped wanting to own homes. Because the math stopped working for most of them.
+
+                    <br><br>Mortgage rates, insurance costs, property taxes. The barriers have compounded. And while many wait for conditions to ease, capital is quietly moving toward those who build and hold quality assets in markets that keep attracting people.
+
+                    <br><br>Dubai recorded over AED 55 billion in residential transactions in January alone. The shift is not theoretical. It is measurable.
+                </div>
+                <div class="post-tags">#RealEstate #MarketShift #LuxuryLiving #Dubai</div>
+                <span class="post-platform">LinkedIn / Instagram</span>
+            </div>
+        </div>
+
+        <!-- Post 2 -->
+        <div class="post-card">
+            <div class="post-image">
+                <img src="post2-penthouse.jpg" alt="Luxury penthouse interior with ocean view">
+            </div>
+            <div class="post-content">
+                <div class="post-number">Post 02 of 05</div>
+                <div class="post-headline">Wealth is built in <em>the rooms you choose</em></div>
+                <div class="post-body">
+                    Cardone shared something worth sitting with: his first multifamily deal changed everything. Not because the returns were extraordinary. Because it taught him how real estate compounds differently than anything else.
+
+                    <br><br>Cash flow. Appreciation. Leverage. Tax advantages. No other asset class stacks all four at once. The lesson took him from a single property to a billion-dollar portfolio, and the principle has not changed.
+
+                    <br><br>The question was never whether real estate works. It was whether you start.
+                </div>
+                <div class="post-tags">#WealthBuilding #RealEstateInvesting #PropertyPortfolio</div>
+                <span class="post-platform">LinkedIn / Twitter</span>
+            </div>
+        </div>
+
+        <!-- Post 3 -->
+        <div class="post-card">
+            <div class="post-image">
+                <img src="post3-architecture.jpg" alt="Minimalist architectural detail with arches and light">
+            </div>
+            <div class="post-content">
+                <div class="post-number">Post 03 of 05</div>
+                <div class="post-headline">The future of ownership <em>is being rewritten</em></div>
+                <div class="post-body">
+                    One of the most striking moments in this conversation: Cardone's conviction that tokenized real estate will reshape how people invest in property entirely.
+
+                    <br><br>Fractional ownership. Borderless transactions. Liquidity where there was none. The technology already exists. What is catching up is the trust and regulation required for institutional scale.
+
+                    <br><br>For those of us building design-led communities across the Gulf, this is not a threat. It is an expansion of who can participate in the kind of living we create.
+                </div>
+                <div class="post-tags">#TokenizedRealEstate #PropTech #Innovation #FutureOfProperty</div>
+                <span class="post-platform">LinkedIn / Twitter</span>
+            </div>
+        </div>
+
+        <!-- Post 4 -->
+        <div class="post-card">
+            <div class="post-image">
+                <img src="post4-villa.jpg" alt="Luxury waterfront villa with infinity pool at sunrise">
+            </div>
+            <div class="post-content">
+                <div class="post-number">Post 04 of 05</div>
+                <div class="post-headline">Timing matters less than <em>conviction</em></div>
+                <div class="post-body">
+                    Everyone wants to buy at the bottom. Almost nobody does. Cardone made the point that the investors who built lasting wealth did not wait for perfect conditions. They bought assets they understood in locations they believed in, and they held them.
+
+                    <br><br>Right now, Dubai is experiencing a convergence that does not happen often: global capital inflow, regulatory clarity, visa reform, and a quality of life that draws talent from every continent. The window is not about price. It is about positioning.
+                </div>
+                <div class="post-tags">#DubaiRealEstate #InvestmentStrategy #LuxuryProperty</div>
+                <span class="post-platform">Instagram / Facebook</span>
+            </div>
+        </div>
+
+        <!-- Post 5 -->
+        <div class="post-card">
+            <div class="post-image">
+                <img src="post5-tower.jpg" alt="Premium residential tower at twilight with reflecting pool">
+            </div>
+            <div class="post-content">
+                <div class="post-number">Post 05 of 05</div>
+                <div class="post-headline">Build something that <em>outlasts the cycle</em></div>
+                <div class="post-body">
+                    The longest thread running through this entire conversation was scale. Not growth for its own sake, but the compounding effect of holding quality real estate over decades.
+
+                    <br><br>Cardone called it building a mini-Blackstone. The ambition is large, but the underlying logic is simple: acquire well-designed properties in strong markets, manage them properly, and let time do most of the work.
+
+                    <br><br>We have always believed that design endures. That the spaces we create should age as gracefully as the materials we choose. That belief, it turns out, is also an investment thesis.
+                </div>
+                <div class="post-tags">#DesignLed #TimelessElegance #LegacyInvesting #EllingtonProperties</div>
+                <span class="post-platform">LinkedIn / Instagram</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ── Footer ── -->
+    <div class="footer">
+        <div class="footer-brand">Ellington Properties</div>
+        <p>Content Studio &mdash; March 2026</p>
+    </div>
+
+</body>
+</html>

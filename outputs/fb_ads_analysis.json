@@ -1,0 +1,914 @@
+{
+  "analysis_date": "2026-03-10",
+  "data_source": "Facebook Ad Library via Apify",
+  "summary": {
+    "total_ads_analyzed": 389,
+    "active_ads": 389,
+    "inactive_ads": 0,
+    "unique_companies": 149,
+    "date_range": {
+      "earliest_ad_start": "2022-03-01",
+      "latest_ad_start": "2026-03-10"
+    },
+    "avg_copy_length_chars": 328,
+    "copy_length_distribution": {
+      "short_under_100": 185,
+      "medium_100_300": 36,
+      "long_300_600": 97,
+      "very_long_over_600": 67
+    }
+  },
+  "top_companies": [
+    {
+      "company": "Azizi Developments",
+      "total_ads": 32,
+      "active_ads": 32,
+      "avg_days_running": 99.1,
+      "formats": {
+        "carousel": 32
+      }
+    },
+    {
+      "company": "DAMAC Properties",
+      "total_ads": 25,
+      "active_ads": 25,
+      "avg_days_running": 9.3,
+      "formats": {
+        "video": 2,
+        "carousel": 23
+      }
+    },
+    {
+      "company": "Element Real Estate",
+      "total_ads": 21,
+      "active_ads": 21,
+      "avg_days_running": 5.0,
+      "formats": {
+        "carousel": 6,
+        "image": 15
+      }
+    },
+    {
+      "company": "Unique Properties",
+      "total_ads": 15,
+      "active_ads": 15,
+      "avg_days_running": 60.6,
+      "formats": {
+        "carousel": 15
+      }
+    },
+    {
+      "company": "Salimou DSS",
+      "total_ads": 11,
+      "active_ads": 11,
+      "avg_days_running": 28.4,
+      "formats": {
+        "video": 11
+      }
+    },
+    {
+      "company": "Sequoia Properties",
+      "total_ads": 9,
+      "active_ads": 9,
+      "avg_days_running": 6.3,
+      "formats": {
+        "video": 9
+      }
+    },
+    {
+      "company": "Percent&Co ",
+      "total_ads": 9,
+      "active_ads": 9,
+      "avg_days_running": 3.9,
+      "formats": {
+        "carousel": 9
+      }
+    },
+    {
+      "company": "Union Square House Real Estate Brokers",
+      "total_ads": 9,
+      "active_ads": 9,
+      "avg_days_running": 49.0,
+      "formats": {
+        "carousel": 9
+      }
+    },
+    {
+      "company": "Avaanta Properties",
+      "total_ads": 8,
+      "active_ads": 8,
+      "avg_days_running": 0.0,
+      "formats": {
+        "image": 2,
+        "carousel": 6
+      }
+    },
+    {
+      "company": "Dubai Luxury Properties",
+      "total_ads": 8,
+      "active_ads": 8,
+      "avg_days_running": 20.0,
+      "formats": {
+        "carousel": 4,
+        "video": 4
+      }
+    },
+    {
+      "company": "Dubai New Launches",
+      "total_ads": 8,
+      "active_ads": 8,
+      "avg_days_running": 13.1,
+      "formats": {
+        "image": 3,
+        "video": 3,
+        "carousel": 2
+      }
+    },
+    {
+      "company": "Skin111 Clinics",
+      "total_ads": 8,
+      "active_ads": 8,
+      "avg_days_running": 29.4,
+      "formats": {
+        "video": 6,
+        "carousel": 2
+      }
+    },
+    {
+      "company": "Heart Of RAK",
+      "total_ads": 7,
+      "active_ads": 7,
+      "avg_days_running": 0.7,
+      "formats": {
+        "carousel": 7
+      }
+    },
+    {
+      "company": "Elite Property",
+      "total_ads": 7,
+      "active_ads": 7,
+      "avg_days_running": 19.0,
+      "formats": {
+        "carousel": 7
+      }
+    },
+    {
+      "company": "Savoir Privé Properties",
+      "total_ads": 6,
+      "active_ads": 6,
+      "avg_days_running": 10.0,
+      "formats": {
+        "carousel": 6
+      }
+    },
+    {
+      "company": "CITIES design and lifestyle store",
+      "total_ads": 6,
+      "active_ads": 6,
+      "avg_days_running": 13.0,
+      "formats": {
+        "carousel": 6
+      }
+    },
+    {
+      "company": "Eminence Real Estate",
+      "total_ads": 6,
+      "active_ads": 6,
+      "avg_days_running": 31.0,
+      "formats": {
+        "carousel": 5,
+        "video": 1
+      }
+    },
+    {
+      "company": "Premium Properties - Dubai",
+      "total_ads": 5,
+      "active_ads": 5,
+      "avg_days_running": 6.6,
+      "formats": {
+        "carousel": 5
+      }
+    },
+    {
+      "company": "Danube Properties",
+      "total_ads": 5,
+      "active_ads": 5,
+      "avg_days_running": 0.0,
+      "formats": {
+        "carousel": 4,
+        "video": 1
+      }
+    },
+    {
+      "company": "Element Real Estate UAE",
+      "total_ads": 4,
+      "active_ads": 4,
+      "avg_days_running": 5.0,
+      "formats": {
+        "video": 1,
+        "image": 3
+      }
+    },
+    {
+      "company": "Almirax Properties",
+      "total_ads": 4,
+      "active_ads": 4,
+      "avg_days_running": 17.0,
+      "formats": {
+        "carousel": 4
+      }
+    },
+    {
+      "company": "Dubai Realty Pro",
+      "total_ads": 3,
+      "active_ads": 3,
+      "avg_days_running": 14.7,
+      "formats": {
+        "carousel": 2,
+        "video": 1
+      }
+    },
+    {
+      "company": "PropLeads Global Marketing Management",
+      "total_ads": 3,
+      "active_ads": 3,
+      "avg_days_running": 44.7,
+      "formats": {
+        "image": 3
+      }
+    },
+    {
+      "company": "Homefinder",
+      "total_ads": 3,
+      "active_ads": 3,
+      "avg_days_running": 86.7,
+      "formats": {
+        "image": 2,
+        "video": 1
+      }
+    },
+    {
+      "company": "Emaar Properties UAE",
+      "total_ads": 3,
+      "active_ads": 3,
+      "avg_days_running": 5.7,
+      "formats": {
+        "carousel": 3
+      }
+    }
+  ],
+  "longest_running_ads": [
+    {
+      "rank": 1,
+      "page_name": "New Lines Properties",
+      "start_date": "2022-03-01 08:00:00",
+      "days_running": 1469,
+      "hook": "{{product.brand}}",
+      "body_text_preview": "{{product.brand}}",
+      "cta_type": "LEARN_MORE",
+      "format_type": "carousel",
+      "copy_length": 17,
+      "ad_archive_id": "501489191446188",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=501489191446188"
+    },
+    {
+      "rank": 2,
+      "page_name": "AX CAPITAL UAE",
+      "start_date": "2023-08-11 07:00:00",
+      "days_running": 941,
+      "hook": "BRANDED WATERFRONT RESIDENCES ON DUBAI ISLANDS BY NAKHEEL | FROM AED 2.6M",
+      "body_text_preview": "BRANDED WATERFRONT RESIDENCES ON DUBAI ISLANDS BY NAKHEEL | FROM AED 2.6M\n\nRIXOS brings its signature all-inclusive, all-exclusive luxury lifestyle experience to Dubai Islands. Offering beachfront residences with branded interiors, residential amenities, and an exclusive Accor Owner Benefits Program*, with a VVIP status.\n\nInviting neighborhood that warmly embraces families, fostering wholesome mom",
+      "cta_type": "LEARN_MORE",
+      "format_type": "video",
+      "copy_length": 1018,
+      "ad_archive_id": "655204566666055",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=655204566666055"
+    },
+    {
+      "rank": 3,
+      "page_name": "AX CAPITAL UAE",
+      "start_date": "2023-08-11 07:00:00",
+      "days_running": 941,
+      "hook": "BRANDED WATERFRONT RESIDENCES ON DUBAI ISLANDS BY NAKHEEL | FROM AED 2.6M",
+      "body_text_preview": "BRANDED WATERFRONT RESIDENCES ON DUBAI ISLANDS BY NAKHEEL | FROM AED 2.6M\n\nRIXOS brings its signature all-inclusive, all-exclusive luxury lifestyle experience to Dubai Islands. Offering beachfront residences with branded interiors, residential amenities, and an exclusive Accor Owner Benefits Program*, with a VVIP status.\n\nInviting neighborhood that warmly embraces families, fostering wholesome mom",
+      "cta_type": "LEARN_MORE",
+      "format_type": "video",
+      "copy_length": 1018,
+      "ad_archive_id": "689133536434978",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=689133536434978"
+    },
+    {
+      "rank": 4,
+      "page_name": "AX CAPITAL-CIS",
+      "start_date": "2023-08-12 07:00:00",
+      "days_running": 940,
+      "hook": "БРЕНДИРОВАННЫЕ РЕЗИДЕНЦИИ НА БЕРЕГУ МОРЯ В DUBAI ISLANDS ОТ NAKHEEL | ОТ 708.000$",
+      "body_text_preview": "БРЕНДИРОВАННЫЕ РЕЗИДЕНЦИИ НА БЕРЕГУ МОРЯ В DUBAI ISLANDS ОТ NAKHEEL | ОТ 708.000$\n\nRIXOS представляет свою фирменную концепцию роскоши «Всё для вас, всё включено» в Dubai Islands. Эксклюзивные резиденции на берегу моря с дизайнерским интерьером, превосходным сервисом и эксклюзивной программой Accor Owner Benefits для резидентов со статусом Very VIP.\n\nПриглашаем в гостеприимное сообщество, где уют ",
+      "cta_type": "SIGN_UP",
+      "format_type": "carousel",
+      "copy_length": 1122,
+      "ad_archive_id": "1058172065343462",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=1058172065343462"
+    },
+    {
+      "rank": 5,
+      "page_name": "Fast sign hub",
+      "start_date": "2023-12-17 08:00:00",
+      "days_running": 813,
+      "hook": "",
+      "body_text_preview": "",
+      "cta_type": "CALL_NOW",
+      "format_type": "image",
+      "copy_length": 0,
+      "ad_archive_id": "1042511216864376",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=1042511216864376"
+    },
+    {
+      "rank": 6,
+      "page_name": "luxury.investments.ae",
+      "start_date": "2024-05-22 07:00:00",
+      "days_running": 656,
+      "hook": "*INTRODUCING THE NEW PHASES AT NAD AL SHEBA GARDENS*",
+      "body_text_preview": "*INTRODUCING THE NEW PHASES AT NAD AL SHEBA GARDENS*\n\nThe private gated community of Nad Al Sheba Gardens welcomes you to live in Dubai at your own pace with a new selection of bespoke residences ranging from 3-bedroom townhouses to 4 to 7-bedroom villas. Each draws inspiration from comfort and nature, providing tranquil living amid winding paths and meticulously landscaped lawns.\n\nStarting from A",
+      "cta_type": "VIEW_INSTAGRAM_PROFILE",
+      "format_type": "carousel",
+      "copy_length": 738,
+      "ad_archive_id": "424701337078352",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=424701337078352"
+    },
+    {
+      "rank": 7,
+      "page_name": "Azizi Developments",
+      "start_date": "2025-06-10 07:00:00",
+      "days_running": 272,
+      "hook": "Discover incredible opportunities at Azizi Riviera, Dubai's premier destination.",
+      "body_text_preview": "Discover incredible opportunities at Azizi Riviera, Dubai's premier destination. With over 20,000 residents nearby, your business can flourish in this vibrant community.\n\nInspired by the elegance of the French Riviera, this waterfront locale is ideal for a wide range of business ventures, ensuring consistent foot traffic. \n\nWith competitive investment options and limited availability, now is the p",
+      "cta_type": "LEARN_MORE",
+      "format_type": "carousel",
+      "copy_length": 528,
+      "ad_archive_id": "1623063048275407",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=1623063048275407"
+    },
+    {
+      "rank": 8,
+      "page_name": "NestWood Realty",
+      "start_date": "2025-06-17 07:00:00",
+      "days_running": 265,
+      "hook": "🌟 Ultimate Luxury at Sobha Siniya Island 🌟",
+      "body_text_preview": "🌟 Ultimate Luxury at Sobha Siniya Island 🌟\n\nImmerse yourself in unparalleled luxury with stunning ocean views, tranquil beaches, and thriving mangroves—your exclusive retreat.\n\n💼 Invest in a High-ROI, Growth-Oriented Development\n📊 New Landmark with Exceptional Appreciation Potential\n\nWhy Choose Sobha Siniya Island?\n\n🏘 Luxury Apartments & Villas\n📊 starting from 1.3 Million AED\n🚤 Seafront Living wit",
+      "cta_type": "SIGN_UP",
+      "format_type": "video",
+      "copy_length": 690,
+      "ad_archive_id": "1056424242608215",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=1056424242608215"
+    },
+    {
+      "rank": 9,
+      "page_name": "Azizi Developments",
+      "start_date": "2025-08-12 07:00:00",
+      "days_running": 209,
+      "hook": "{{product.brand}}",
+      "body_text_preview": "{{product.brand}}",
+      "cta_type": "LEARN_MORE",
+      "format_type": "carousel",
+      "copy_length": 17,
+      "ad_archive_id": "1342337590806105",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=1342337590806105"
+    },
+    {
+      "rank": 10,
+      "page_name": "Azizi Developments",
+      "start_date": "2025-08-14 07:00:00",
+      "days_running": 207,
+      "hook": "{{product.brand}}",
+      "body_text_preview": "{{product.brand}}",
+      "cta_type": "LEARN_MORE",
+      "format_type": "carousel",
+      "copy_length": 17,
+      "ad_archive_id": "1153109409989912",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=1153109409989912"
+    },
+    {
+      "rank": 11,
+      "page_name": "Azizi Developments",
+      "start_date": "2025-08-17 07:00:00",
+      "days_running": 204,
+      "hook": "{{product.brand}}",
+      "body_text_preview": "{{product.brand}}",
+      "cta_type": "LEARN_MORE",
+      "format_type": "carousel",
+      "copy_length": 17,
+      "ad_archive_id": "787947553670930",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=787947553670930"
+    },
+    {
+      "rank": 12,
+      "page_name": "Azizi Developments",
+      "start_date": "2025-08-21 07:00:00",
+      "days_running": 200,
+      "hook": "{{product.brand}}",
+      "body_text_preview": "{{product.brand}}",
+      "cta_type": "LEARN_MORE",
+      "format_type": "carousel",
+      "copy_length": 17,
+      "ad_archive_id": "1061731399461372",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=1061731399461372"
+    },
+    {
+      "rank": 13,
+      "page_name": "Azizi Developments",
+      "start_date": "2025-08-28 07:00:00",
+      "days_running": 193,
+      "hook": "{{product.brand}}",
+      "body_text_preview": "{{product.brand}}",
+      "cta_type": "LEARN_MORE",
+      "format_type": "carousel",
+      "copy_length": 17,
+      "ad_archive_id": "815948637528236",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=815948637528236"
+    },
+    {
+      "rank": 14,
+      "page_name": "Azizi Developments",
+      "start_date": "2025-08-28 07:00:00",
+      "days_running": 193,
+      "hook": "{{product.brand}}",
+      "body_text_preview": "{{product.brand}}",
+      "cta_type": "LEARN_MORE",
+      "format_type": "carousel",
+      "copy_length": 17,
+      "ad_archive_id": "1085957810361185",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=1085957810361185"
+    },
+    {
+      "rank": 15,
+      "page_name": "Azizi Developments",
+      "start_date": "2025-08-29 07:00:00",
+      "days_running": 192,
+      "hook": "{{product.brand}}",
+      "body_text_preview": "{{product.brand}}",
+      "cta_type": "LEARN_MORE",
+      "format_type": "carousel",
+      "copy_length": 17,
+      "ad_archive_id": "1255576559700386",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=1255576559700386"
+    },
+    {
+      "rank": 16,
+      "page_name": "Azizi Developments",
+      "start_date": "2025-08-30 07:00:00",
+      "days_running": 191,
+      "hook": "{{product.brand}}",
+      "body_text_preview": "{{product.brand}}",
+      "cta_type": "LEARN_MORE",
+      "format_type": "carousel",
+      "copy_length": 17,
+      "ad_archive_id": "1410162440048110",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=1410162440048110"
+    },
+    {
+      "rank": 17,
+      "page_name": "Azizi Developments",
+      "start_date": "2025-09-16 07:00:00",
+      "days_running": 174,
+      "hook": "{{product.brand}}",
+      "body_text_preview": "{{product.brand}}",
+      "cta_type": "LEARN_MORE",
+      "format_type": "carousel",
+      "copy_length": 17,
+      "ad_archive_id": "769873222322668",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=769873222322668"
+    },
+    {
+      "rank": 18,
+      "page_name": "Azizi Developments",
+      "start_date": "2025-09-16 07:00:00",
+      "days_running": 174,
+      "hook": "{{product.brand}}",
+      "body_text_preview": "{{product.brand}}",
+      "cta_type": "LEARN_MORE",
+      "format_type": "carousel",
+      "copy_length": 17,
+      "ad_archive_id": "819793470582491",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=819793470582491"
+    },
+    {
+      "rank": 19,
+      "page_name": "Azizi Developments",
+      "start_date": "2025-09-25 07:00:00",
+      "days_running": 165,
+      "hook": "{{product.brand}}",
+      "body_text_preview": "{{product.brand}}",
+      "cta_type": "LEARN_MORE",
+      "format_type": "carousel",
+      "copy_length": 17,
+      "ad_archive_id": "1750723442239292",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=1750723442239292"
+    },
+    {
+      "rank": 20,
+      "page_name": "Azizi Developments",
+      "start_date": "2025-09-25 07:00:00",
+      "days_running": 165,
+      "hook": "{{product.brand}}",
+      "body_text_preview": "{{product.brand}}",
+      "cta_type": "LEARN_MORE",
+      "format_type": "carousel",
+      "copy_length": 17,
+      "ad_archive_id": "1813504659280503",
+      "ad_library_url": "https://www.facebook.com/ads/library/?id=1813504659280503"
+    }
+  ],
+  "hook_patterns": [
+    {
+      "category": "other",
+      "count": 268,
+      "percentage": 69.6,
+      "examples": [
+        "{{product.brand}}",
+        "{{product.brand}}",
+        "{{product.brand}}",
+        "{{product.brand}}",
+        "Piazza Roma Offices at DAMAC Lagoons offer a new commercial destination built for the 15-minute city - connected to DAMA..."
+      ]
+    },
+    {
+      "category": "luxury_lifestyle",
+      "count": 30,
+      "percentage": 7.8,
+      "examples": [
+        "🏡 Own Luxury in Dubai with Exclusive Ramadan Offers!",
+        "🏡 Own Luxury in Dubai with Exclusive Ramadan Offers!",
+        "Experience iconic luxury at Cavalli Tower by DAMAC Properties.",
+        "🏡 Own Luxury in Dubai with Exclusive Ramadan Offers!",
+        "🏡 Own Luxury in Dubai with Exclusive Ramadan Offers!"
+      ]
+    },
+    {
+      "category": "price_led",
+      "count": 29,
+      "percentage": 7.5,
+      "examples": [
+        "احصل على خصم يصل إلى 14% على مشاريع Azizi خلال فعالية حصرية في دبي.",
+        "10 Billion AED sold in just 10 hours - Only in Dubai.",
+        "احصل على خصم يصل إلى 14% على مشاريع Azizi خلال فعالية حصرية في دبي.",
+        "احصل على خصم يصل إلى 14% على مشاريع Azizi خلال فعالية حصرية في دبي.",
+        "احصل على خصم يصل إلى 14% على مشاريع Azizi خلال فعالية حصرية في دبي."
+      ]
+    },
+    {
+      "category": "location_led",
+      "count": 23,
+      "percentage": 6.0,
+      "examples": [
+        "FREE DUBAI LANDLORD TRAINING FOR OFWS",
+        "Looking for your future home? Visit Bayut and check out the latest properties in Dubai.",
+        "A private villa lifestyle in one of Dubai’s most established master communities.",
+        "A private villa lifestyle in one of Dubai’s most established master communities.",
+        "REDLAC Real Estate LLC is based in Dubai UAE."
+      ]
+    },
+    {
+      "category": "aspirational_you",
+      "count": 8,
+      "percentage": 2.1,
+      "examples": [
+        "As a business owner, you build assets that grow.",
+        "Position your retail business for growth, with an address that matches your ambitions and your customers’ aspirations.",
+        "Stop dreaming.",
+        "Your cart called—it’s feeling a little empty. Let’s fix that✨🛍️🛒🛒",
+        "You don’t need to hit the gym to mussel up this weekend…"
+      ]
+    },
+    {
+      "category": "question",
+      "count": 8,
+      "percentage": 2.1,
+      "examples": [
+        "Want a brighter, smoother, and youthful complexion?",
+        "Why Choose Danube Breeze?",
+        "Need EJARI with inspections for your business?",
+        "You’ve heard of collagen… but do you really know what it is?🤔",
+        "Struggling with active acne?🥴"
+      ]
+    },
+    {
+      "category": "investment_led",
+      "count": 6,
+      "percentage": 1.6,
+      "examples": [
+        "Invest in Dubai’s thriving real estate market with Azizi Developments!",
+        "Looking for a smart investment or a perfect home in Dubai?",
+        "Im Auftrag eines Investors haben wir das Wohnprojekt Sobha One von Sobha Realty analysiert.",
+        "Looking for a lifestyle home with strong investment potential? 💼🏡",
+        "🌊 Investissement à Dubaï, : performance historique en bord de mer. +170 000–225 000 € sur 4 ans"
+      ]
+    },
+    {
+      "category": "new_launch",
+      "count": 6,
+      "percentage": 1.6,
+      "examples": [
+        "🌴 LAUNCHING ANTIGUA AT DAMAC ISLANDS 🌴",
+        "✨ NEW LAUNCH IN JVC – SERENZ BY DANUBE ✨",
+        "⏰ Introducing All Day Play at Orange Wheels 🧡",
+        "New launch in Design District - location:",
+        "In Jumeirah 1 Dubai New Launch"
+      ]
+    },
+    {
+      "category": "urgency_scarcity",
+      "count": 5,
+      "percentage": 1.3,
+      "examples": [
+        "The final expression of island elegance arrives.",
+        "The final expression of island elegance arrives.",
+        "Don't miss out on the latest properties {{product.brand}} in {{product.custom_label_3}}, visit Bayut now!",
+        "🚨 Limited Time Offer! 🚨",
+        "Unlimited Mussels & Fries Every Friday!"
+      ]
+    },
+    {
+      "category": "event_registration",
+      "count": 2,
+      "percentage": 0.5,
+      "examples": [
+        "Humbled and truly grateful to receive the Ramadan Elite Broker Award at the Suhoor Event 🌙✨",
+        "Join us for a memorable Ramadan evening 🌙✨"
+      ]
+    }
+  ],
+  "cta_patterns": [
+    {
+      "cta_type": "LEARN_MORE",
+      "count": 181,
+      "percentage": 46.5
+    },
+    {
+      "cta_type": "WHATSAPP_MESSAGE",
+      "count": 39,
+      "percentage": 10.0
+    },
+    {
+      "cta_type": "BOOK_TRAVEL",
+      "count": 30,
+      "percentage": 7.7
+    },
+    {
+      "cta_type": "SIGN_UP",
+      "count": 29,
+      "percentage": 7.5
+    },
+    {
+      "cta_type": "APPLY_NOW",
+      "count": 23,
+      "percentage": 5.9
+    },
+    {
+      "cta_type": "VIEW_INSTAGRAM_PROFILE",
+      "count": 20,
+      "percentage": 5.1
+    },
+    {
+      "cta_type": "MESSAGE_PAGE",
+      "count": 18,
+      "percentage": 4.6
+    },
+    {
+      "cta_type": "GET_QUOTE",
+      "count": 16,
+      "percentage": 4.1
+    },
+    {
+      "cta_type": "SHOP_NOW",
+      "count": 7,
+      "percentage": 1.8
+    },
+    {
+      "cta_type": "GET_OFFER",
+      "count": 6,
+      "percentage": 1.5
+    },
+    {
+      "cta_type": "INSTAGRAM_MESSAGE",
+      "count": 3,
+      "percentage": 0.8
+    },
+    {
+      "cta_type": "CALL_NOW",
+      "count": 3,
+      "percentage": 0.8
+    },
+    {
+      "cta_type": "LIKE_PAGE",
+      "count": 3,
+      "percentage": 0.8
+    },
+    {
+      "cta_type": "NONE",
+      "count": 2,
+      "percentage": 0.5
+    },
+    {
+      "cta_type": "INSTALL_MOBILE_APP",
+      "count": 2,
+      "percentage": 0.5
+    },
+    {
+      "cta_type": "GET_IN_TOUCH",
+      "count": 2,
+      "percentage": 0.5
+    },
+    {
+      "cta_type": "CONTACT_US",
+      "count": 2,
+      "percentage": 0.5
+    },
+    {
+      "cta_type": "VISIT_PROFILE",
+      "count": 1,
+      "percentage": 0.3
+    },
+    {
+      "cta_type": "NO_BUTTON",
+      "count": 1,
+      "percentage": 0.3
+    },
+    {
+      "cta_type": "PAY_TO_ACCESS",
+      "count": 1,
+      "percentage": 0.3
+    }
+  ],
+  "format_breakdown": {
+    "totals": {
+      "carousel": 212,
+      "video": 100,
+      "image": 77
+    },
+    "percentages": {
+      "carousel": 54.5,
+      "video": 25.7,
+      "image": 19.8
+    },
+    "by_active_status": {
+      "active": {
+        "image": 77,
+        "video": 100,
+        "carousel": 212
+      },
+      "inactive": {}
+    }
+  },
+  "selling_point_themes": [
+    {
+      "theme": "luxury_lifestyle",
+      "ad_count": 87,
+      "percentage": 22.4,
+      "top_companies_using": [
+        "Salimou DSS",
+        "Sequoia Properties",
+        "Skin111 Clinics",
+        "Dubai New Launches",
+        "CITIES design and lifestyle store"
+      ]
+    },
+    {
+      "theme": "community_family",
+      "ad_count": 81,
+      "percentage": 20.8,
+      "top_companies_using": [
+        "Sequoia Properties",
+        "Skin111 Clinics",
+        "Heart Of RAK",
+        "Dubai New Launches",
+        "Dubai Luxury Properties"
+      ]
+    },
+    {
+      "theme": "location_connectivity",
+      "ad_count": 62,
+      "percentage": 15.9,
+      "top_companies_using": [
+        "Sequoia Properties",
+        "Dubai New Launches",
+        "CITIES design and lifestyle store",
+        "Dubai Luxury Properties",
+        "The Vantage Point"
+      ]
+    },
+    {
+      "theme": "exclusivity_scarcity",
+      "ad_count": 51,
+      "percentage": 13.1,
+      "top_companies_using": [
+        "Sequoia Properties",
+        "CITIES design and lifestyle store",
+        "Dubai Luxury Properties",
+        "The Vantage Point",
+        "DAMAC Properties"
+      ]
+    },
+    {
+      "theme": "roi_investment",
+      "ad_count": 50,
+      "percentage": 12.9,
+      "top_companies_using": [
+        "Sequoia Properties",
+        "Dubai New Launches",
+        "Dubai Luxury Properties",
+        "The Vantage Point",
+        "The Global Filipino Magazine"
+      ]
+    },
+    {
+      "theme": "design_architecture",
+      "ad_count": 50,
+      "percentage": 12.9,
+      "top_companies_using": [
+        "Skin111 Clinics",
+        "Dubai New Launches",
+        "CITIES design and lifestyle store",
+        "Rapid Deals Real Estate",
+        "Urban Oasis Properties"
+      ]
+    },
+    {
+      "theme": "price_payment_plans",
+      "ad_count": 48,
+      "percentage": 12.3,
+      "top_companies_using": [
+        "Sequoia Properties",
+        "Skin111 Clinics",
+        "Dubai Luxury Properties",
+        "ELXR Properties",
+        "Homefinder"
+      ]
+    },
+    {
+      "theme": "amenities",
+      "ad_count": 42,
+      "percentage": 10.8,
+      "top_companies_using": [
+        "Skin111 Clinics",
+        "PropLeads Global Marketing Management",
+        "Homefinder",
+        "Rapid Deals Real Estate",
+        "Urban Oasis Properties"
+      ]
+    },
+    {
+      "theme": "handover_ready",
+      "ad_count": 25,
+      "percentage": 6.4,
+      "top_companies_using": [
+        "Sequoia Properties",
+        "Rapid Deals Real Estate",
+        "Velnix Properties LLC",
+        "Spec Home Properties",
+        "Smart World Real Estate"
+      ]
+    },
+    {
+      "theme": "brand_trust",
+      "ad_count": 22,
+      "percentage": 5.7,
+      "top_companies_using": [
+        "Skin111 Clinics",
+        "Dubai Luxury Properties",
+        "Urban Oasis Properties",
+        "Creative Homes Real Estate",
+        "Golden Dot Dubai Properties"
+      ]
+    },
+    {
+      "theme": "golden_visa",
+      "ad_count": 9,
+      "percentage": 2.3,
+      "top_companies_using": [
+        "Al Nakheel Travel and Tourism L.L.C",
+        "Sigma Holidays UAE",
+        "Spec Home Properties",
+        "Smart World Real Estate",
+        "dubaipropertyshowlondon"
+      ]
+    }
+  ],
+  "key_insights": [
+    "Total dataset: 389 ads from 149 companies. 389 are currently active (100%).",
+    "The longest-running active ad has been live for 1469 days (New Lines Properties), indicating sustained profitability.",
+    "Top 3 advertisers by volume: Azizi Developments (32 ads), DAMAC Properties (25 ads), Element Real Estate (21 ads).",
+    "Format preference: carousel dominates at 54% of all ads. Among top 20 longest-running ads, carousel is most common (16/20).",
+    "Most used CTA: 'LEARN_MORE' (181 ads, 47%). Among top performers: 'LEARN_MORE' dominates.",
+    "Average copy length across all ads: 328 chars. Top performers average 267 chars — shorter than average, suggesting concise copy converts better.",
+    "Most common hook type: 'other' (268 ads, 69.6%). Price-led and location-led hooks are heavily used.",
+    "Top selling themes: luxury_lifestyle, community_family, location_connectivity, exclusivity_scarcity — these are the dominant value propositions across competitors.",
+    "Payment plan messaging appears in 48 ads — a key differentiator in Dubai RE marketing.",
+    "WhatsApp and Messenger CTAs are used by 57 ads, reflecting Dubai's chat-first sales culture.",
+    "Ellington opportunity: Few competitors lead with design/architecture messaging (50 ads). This is Ellington's core brand strength and a white space to own.",
+    "Golden visa is mentioned in only 9 ads — an underused angle that could be effective for international buyers.",
+    "Video ads make up 26% of all ads but may have higher engagement — worth testing more heavily.",
+    "Carousel/multi-image ads represent 54% — useful for showcasing multiple units or amenities.",
+    "Event-based ads (exhibitions, sales events) are common among top advertisers — consider Ellington-hosted events as a lead gen strategy."
+  ]
+}

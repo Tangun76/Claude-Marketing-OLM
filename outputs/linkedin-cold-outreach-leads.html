@@ -1,0 +1,1787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ellington Properties — LinkedIn Cold Outreach Leads</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  
+  body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background: #faf9f7;
+    color: #2c2c2c;
+    line-height: 1.6;
+  }
+  
+  .header {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    color: #f0ebe3;
+    padding: 48px 40px;
+    text-align: center;
+  }
+  
+  .header h1 {
+    font-size: 28px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  
+  .header .subtitle {
+    font-style: italic;
+    font-size: 16px;
+    color: #c4b89e;
+    letter-spacing: 1px;
+  }
+  
+  .header .meta {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #8a8a8a;
+  }
+  
+  .stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 24px 40px;
+    background: #fff;
+    border-bottom: 1px solid #e8e4de;
+  }
+  
+  .stat {
+    text-align: center;
+  }
+  
+  .stat .number {
+    font-size: 32px;
+    font-weight: 300;
+    color: #0f3460;
+  }
+  
+  .stat .label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #888;
+    margin-top: 4px;
+  }
+  
+  .controls {
+    padding: 20px 40px;
+    background: #fff;
+    border-bottom: 1px solid #e8e4de;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  
+  .controls label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #666;
+    margin-right: 8px;
+  }
+  
+  .filter-btn {
+    padding: 6px 16px;
+    border: 1px solid #d0c9be;
+    background: transparent;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: all 0.2s;
+    color: #555;
+  }
+  
+  .filter-btn:hover, .filter-btn.active {
+    background: #0f3460;
+    color: #fff;
+    border-color: #0f3460;
+  }
+  
+  .search-box {
+    margin-left: auto;
+    padding: 8px 16px;
+    border: 1px solid #d0c9be;
+    border-radius: 20px;
+    font-family: inherit;
+    font-size: 13px;
+    width: 250px;
+    outline: none;
+  }
+  
+  .search-box:focus {
+    border-color: #0f3460;
+  }
+  
+  .table-container {
+    padding: 0 40px 60px;
+    margin-top: 20px;
+    overflow-x: auto;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  
+  thead th {
+    background: #1a1a2e;
+    color: #f0ebe3;
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 400;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  
+  tbody td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #f0ece6;
+    vertical-align: top;
+  }
+  
+  tbody tr:hover {
+    background: #faf7f2;
+  }
+  
+  .lead-name {
+    font-weight: 600;
+    color: #1a1a2e;
+    font-size: 14px;
+  }
+  
+  .lead-headline {
+    font-size: 12px;
+    color: #777;
+    margin-top: 3px;
+    line-height: 1.4;
+  }
+  
+  .lead-location {
+    font-size: 11px;
+    color: #999;
+    margin-top: 2px;
+  }
+  
+  .linkedin-link {
+    color: #0077b5;
+    text-decoration: none;
+    font-size: 13px;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  
+  .linkedin-link:hover {
+    text-decoration: underline;
+  }
+  
+  .opener-text {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #444;
+    max-width: 500px;
+  }
+  
+  .copy-btn {
+    margin-top: 8px;
+    padding: 4px 12px;
+    border: 1px solid #d0c9be;
+    background: transparent;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+    border-radius: 12px;
+    transition: all 0.2s;
+    color: #777;
+  }
+  
+  .copy-btn:hover {
+    background: #0f3460;
+    color: #fff;
+    border-color: #0f3460;
+  }
+  
+  .copy-btn.copied {
+    background: #2d6a4f;
+    color: #fff;
+    border-color: #2d6a4f;
+  }
+  
+  .segment-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+  }
+  
+  .segment-badge.investors { background: #e8f0fe; color: #1a56db; }
+  .segment-badge.executives { background: #fef3c7; color: #92400e; }
+  .segment-badge.entrepreneurs { background: #d1fae5; color: #065f46; }
+  .segment-badge.brokers { background: #fce7f3; color: #9d174d; }
+  
+  .row-num {
+    color: #bbb;
+    font-size: 12px;
+    text-align: center;
+  }
+  
+  .footer {
+    text-align: center;
+    padding: 30px;
+    color: #999;
+    font-size: 12px;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Ellington Properties</h1>
+  <div class="subtitle">LinkedIn Cold Outreach — Personalized Leads</div>
+  <div class="meta">Generated March 10, 2026 &middot; 100 Qualified Leads &middot; Dubai & UAE Market</div>
+</div>
+
+<div class="stats">
+  <div class="stat">
+    <div class="number">30</div>
+    <div class="label">Real Estate Investors</div>
+  </div>
+  <div class="stat">
+    <div class="number">27</div>
+    <div class="label">C-Suite Executives</div>
+  </div>
+  <div class="stat">
+    <div class="number">26</div>
+    <div class="label">Entrepreneurs</div>
+  </div>
+  <div class="stat">
+    <div class="number">17</div>
+    <div class="label">Real Estate Brokers</div>
+  </div>
+</div>
+
+<div class="controls">
+  <label>Filter:</label>
+  <button class="filter-btn active" onclick="filterLeads('all')">All</button>
+  <button class="filter-btn" onclick="filterLeads('investors')">Investors</button>
+  <button class="filter-btn" onclick="filterLeads('executives')">Executives</button>
+  <button class="filter-btn" onclick="filterLeads('entrepreneurs')">Entrepreneurs</button>
+  <button class="filter-btn" onclick="filterLeads('brokers')">Brokers</button>
+  <input type="text" class="search-box" placeholder="Search leads..." oninput="searchLeads(this.value)">
+</div>
+
+<div class="table-container">
+<table>
+<thead>
+  <tr>
+    <th style="width:40px">#</th>
+    <th style="width:200px">Lead</th>
+    <th style="width:100px">Segment</th>
+    <th style="width:120px">LinkedIn</th>
+    <th>Personalized Opener</th>
+  </tr>
+</thead>
+<tbody id="leads-body">
+  <tr class="lead-row" data-segment="investors" data-search="james paul crompton real estate investment ii group cfo ii leadership ii business development ii strategic financial planning ii portfolio management ii business transformation ii talent development ii investor relations ii emea &amp; apac dubai, united arab emirates">
+    <td class="row-num">1</td>
+    <td>
+      <div class="lead-name">James Paul Crompton</div>
+      <div class="lead-headline">Real Estate Investment II Group CFO II Leadership II Business Development II Strategic Financial Planning II Portfolio M</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/paulcrompton" target="_blank" class="linkedin-link">&#x1F517; paulcrompton</a></td>
+    <td>
+      <div class="opener-text">Hi James, I came across your profile and was impressed by your work at Luxe Finder Real Estate LLC. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi James, I came across your profile and was impressed by your work at Luxe Finder Real Estate LLC. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="amanda llewellyn committed partner &amp; mortgage broker  🏡 ╽📍dubai, uae ╽ helping people secure the right mortgage with clear navigation ╽ ✈️ travel &amp; adventure enthusiast ╽ exploring buying/refinancing? i’m here to help ╽ call or wa ⤵️ dubai, united arab emirates">
+    <td class="row-num">2</td>
+    <td>
+      <div class="lead-name">Amanda Llewellyn</div>
+      <div class="lead-headline">Committed Partner &amp; Mortgage Broker  🏡 ╽📍Dubai, UAE ╽ Helping people secure the right mortgage with clear navigation ╽ ✈</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/amanda-llewellyn" target="_blank" class="linkedin-link">&#x1F517; amanda-llewellyn</a></td>
+    <td>
+      <div class="opener-text">Hi Amanda, I came across your profile and was impressed by your work at The Mortgage Boutique. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Amanda, I came across your profile and was impressed by your work at The Mortgage Boutique. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="frederik bisbjerg - mba transforming insurance with ai | global digital strategist | board member dubai, united arab emirates">
+    <td class="row-num">3</td>
+    <td>
+      <div class="lead-name">Frederik Bisbjerg - MBA</div>
+      <div class="lead-headline">Transforming Insurance with AI | Global Digital Strategist | Board Member</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/frederikbisbjerg" target="_blank" class="linkedin-link">&#x1F517; frederikbisbjerg</a></td>
+    <td>
+      <div class="opener-text">Hi Frederik, came across your profile and found your background at Confidential really interesting. I work in Dubai&#x27;s luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Frederik, came across your profile and found your background at Confidential really interesting. I work in Dubai's luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="roy nasr founder and chief executive officer at rgn group i real estate development &amp; investment focused services i government advisory  i lbs sloan fellow dubai, united arab emirates">
+    <td class="row-num">4</td>
+    <td>
+      <div class="lead-name">Roy Nasr</div>
+      <div class="lead-headline">Founder and Chief Executive Officer at RGN Group I Real Estate Development &amp; Investment Focused Services I Government Ad</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/roy-nasr" target="_blank" class="linkedin-link">&#x1F517; roy-nasr</a></td>
+    <td>
+      <div class="opener-text">Hi Roy, I came across your profile and was impressed by your work at RGN Group. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Roy, I came across your profile and was impressed by your work at RGN Group. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="jeanclude mbaku sports business &amp; real estate off-plan capital allocator | revenue architect |.  
+
+founder &amp; ceo at diversity sports llc | bridging strategy and innovation dubai, united arab emirates">
+    <td class="row-num">5</td>
+    <td>
+      <div class="lead-name">JEANCLUDE MBAKU</div>
+      <div class="lead-headline">Sports Business &amp; Real Estate Off-plan Capital Allocator | Revenue Architect |.  
+
+Founder &amp; CEO at Diversity Sports LLC</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/jeanclude-mbaku" target="_blank" class="linkedin-link">&#x1F517; jeanclude-mbaku</a></td>
+    <td>
+      <div class="opener-text">Hi JEANCLUDE, I came across your profile and was impressed by your work at Diversity Sports LLC. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi JEANCLUDE, I came across your profile and was impressed by your work at Diversity Sports LLC. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="jerin raja r [real estate | media | tech | events] marketing-sales driven dubai, united arab emirates">
+    <td class="row-num">6</td>
+    <td>
+      <div class="lead-name">Jerin Raja R</div>
+      <div class="lead-headline">[Real Estate | Media | Tech | Events] Marketing-Sales Driven</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/jerrytalks" target="_blank" class="linkedin-link">&#x1F517; jerrytalks</a></td>
+    <td>
+      <div class="opener-text">Hi Jerin, I came across your profile and was impressed by your work at SkyHigh Elite Realty LLC. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Jerin, I came across your profile and was impressed by your work at SkyHigh Elite Realty LLC. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="hassan jahedpari zenith group - ceo, 
+the founder and ceos oversees operations across 12 subsidiary companies, include property development, real estate, full in house construction, design, property management and more. dubai, united arab emirates">
+    <td class="row-num">7</td>
+    <td>
+      <div class="lead-name">HASSAN JAHEDPARI</div>
+      <div class="lead-headline">Zenith Group - CEO, 
+The Founder and CEOs oversees operations across 12 subsidiary companies, include property developme</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/hassanjahedpari" target="_blank" class="linkedin-link">&#x1F517; hassanjahedpari</a></td>
+    <td>
+      <div class="opener-text">Hi HASSAN, I came across your profile and was impressed by your work at Zenith Group. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi HASSAN, I came across your profile and was impressed by your work at Zenith Group. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="mohamed gouali, phd investing in strategies that generate sustainable and superior returns. 
+empowering family offices, swf, hnwi, funds, and global financial institutions | 600+ closed deals | $80 bn transactions. dubai, dubai, united arab emirates">
+    <td class="row-num">8</td>
+    <td>
+      <div class="lead-name">Mohamed Gouali, PhD</div>
+      <div class="lead-headline">Investing in strategies that generate sustainable and superior returns. 
+Empowering family offices, SWF, HNWI, Funds, an</div>
+      <div class="lead-location">Dubai, Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/mohamedgouali" target="_blank" class="linkedin-link">&#x1F517; mohamedgouali</a></td>
+    <td>
+      <div class="opener-text">Hi Mohamed, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Mohamed, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="nasser massoud founder &amp; md concept realisation | ucl gbsh chair of external advisory board | ppps thought leader | board member the kingdom health | wappp chair social sector ppps | senior adviser tvm healthcare capital | teaming | dubai, united arab emirates">
+    <td class="row-num">9</td>
+    <td>
+      <div class="lead-name">Nasser Massoud</div>
+      <div class="lead-headline">Founder &amp; MD Concept Realisation | UCL GBSH Chair of External Advisory Board | PPPs Thought Leader | Board Member The Ki</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/nasser-massoud" target="_blank" class="linkedin-link">&#x1F517; nasser-massoud</a></td>
+    <td>
+      <div class="opener-text">Hi Nasser, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Nasser, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="jp . founder | igaming platforms &amp; sportsbook technology | helping operators build, scale, and power real-money igaming platforms with the right tech stack, apis, and infrastructure dubai, united arab emirates">
+    <td class="row-num">10</td>
+    <td>
+      <div class="lead-name">JP .</div>
+      <div class="lead-headline">Founder | iGaming Platforms &amp; Sportsbook Technology | Helping Operators Build, Scale, and Power Real-money iGaming Platf</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/jpinvesta" target="_blank" class="linkedin-link">&#x1F517; jpinvesta</a></td>
+    <td>
+      <div class="opener-text">Hi JP, really interesting to see what you&#x27;re building at Autotroph iGaming. I work in the luxury real estate space in Dubai and I&#x27;m always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi JP, really interesting to see what you're building at Autotroph iGaming. I work in the luxury real estate space in Dubai and I'm always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="arif mubarak al shamsi group chief operations officer - dubai holding asset management dubai, united arab emirates">
+    <td class="row-num">11</td>
+    <td>
+      <div class="lead-name">Arif Mubarak Al Shamsi</div>
+      <div class="lead-headline">Group Chief Operations Officer - Dubai Holding Asset Management</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/arifmubarak" target="_blank" class="linkedin-link">&#x1F517; arifmubarak</a></td>
+    <td>
+      <div class="opener-text">Hi Arif, I came across your profile and was impressed by your work at Dubai Holding Asset Management. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Arif, I came across your profile and was impressed by your work at Dubai Holding Asset Management. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="jonathan d. cordero industrial value architect | turnaround ceo | strategic investor | board director | mining &amp; energy transition dubai, united arab emirates">
+    <td class="row-num">12</td>
+    <td>
+      <div class="lead-name">Jonathan D. Cordero</div>
+      <div class="lead-headline">Industrial Value Architect | Turnaround CEO | Strategic Investor | Board Director | Mining &amp; Energy Transition</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/jdcordero" target="_blank" class="linkedin-link">&#x1F517; jdcordero</a></td>
+    <td>
+      <div class="opener-text">Hi Jonathan, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Jonathan, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="godwin t. enterprise ai architect @ microsoft | ai solutions | digital transformation | future of work ) | msc, exec-mba | sports &amp; fitness enthusiast .... dubai, united arab emirates">
+    <td class="row-num">13</td>
+    <td>
+      <div class="lead-name">Godwin T.</div>
+      <div class="lead-headline">Enterprise AI Architect @ Microsoft | AI Solutions | Digital Transformation | Future of Work ) | MSc, Exec-MBA | Sports </div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/godwintenzing" target="_blank" class="linkedin-link">&#x1F517; godwintenzing</a></td>
+    <td>
+      <div class="opener-text">Hi Godwin, came across your profile and found your background at Microsoft really interesting. I work in Dubai&#x27;s luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Godwin, came across your profile and found your background at Microsoft really interesting. I work in Dubai's luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="rachid maliki i transform supply chain anxiety into brand confidence, ensuring you never lose sleep over a promise you cannot keep | i help leaders turn their supply chains into the backbones of brand integrity | strategies &amp; success dubai, united arab emirates">
+    <td class="row-num">14</td>
+    <td>
+      <div class="lead-name">Rachid Maliki</div>
+      <div class="lead-headline">I Transform Supply Chain Anxiety into Brand Confidence, Ensuring you never lose Sleep Over a Promise you cannot Keep | I</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/rachidmaliki" target="_blank" class="linkedin-link">&#x1F517; rachidmaliki</a></td>
+    <td>
+      <div class="opener-text">Hi Rachid, came across your profile and found your background at 𝐈𝐍𝐅𝐈𝐍𝐈𝐓𝐘 𝐏𝐑𝐈𝐌𝐄 really interesting. I work in Dubai&#x27;s luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Rachid, came across your profile and found your background at 𝐈𝐍𝐅𝐈𝐍𝐈𝐓𝐘 𝐏𝐑𝐈𝐌𝐄 really interesting. I work in Dubai's luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="maged mostafa growth executive | ai innovation leader | 
+2 exits &amp; 1 ipo dubai, united arab emirates">
+    <td class="row-num">15</td>
+    <td>
+      <div class="lead-name">Maged Mostafa</div>
+      <div class="lead-headline">Growth Executive | AI Innovation Leader | 
+2 Exits &amp; 1 IPO</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/magmostafa" target="_blank" class="linkedin-link">&#x1F517; magmostafa</a></td>
+    <td>
+      <div class="opener-text">Hi Maged, came across your profile and found your background at Guideline really interesting. I work in Dubai&#x27;s luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Maged, came across your profile and found your background at Guideline really interesting. I work in Dubai's luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="vanessa braun empowering professionals &amp; my team to become 1% better every day | global cro |  certified executive coach | cems &amp; antler | entrepreneurship &amp; tech dubai, united arab emirates">
+    <td class="row-num">16</td>
+    <td>
+      <div class="lead-name">Vanessa Braun</div>
+      <div class="lead-headline">Empowering Professionals &amp; My Team to Become 1% Better Every Day | Global CRO |  Certified Executive Coach | CEMS &amp; Antl</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/vanessabraun" target="_blank" class="linkedin-link">&#x1F517; vanessabraun</a></td>
+    <td>
+      <div class="opener-text">Hi Vanessa, love seeing the entrepreneurial energy in Dubai — your work at FastCo caught my eye. I&#x27;m in the design-led real estate space and always enjoy connecting with entrepreneurs who are building something meaningful here. Would be great to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Vanessa, love seeing the entrepreneurial energy in Dubai — your work at FastCo caught my eye. I'm in the design-led real estate space and always enjoy connecting with entrepreneurs who are building something meaningful here. Would be great to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="pritpal singh sodhi helping hnis from india, uk, usa &amp; australia invest in dubai real estate | ₹2,300 cr+ deployed | 749 investors | ceo @ mirus global real estate dubai, united arab emirates">
+    <td class="row-num">17</td>
+    <td>
+      <div class="lead-name">Pritpal Singh Sodhi</div>
+      <div class="lead-headline">Helping HNIs from India, UK, USA &amp; Australia Invest in Dubai Real Estate | ₹2,300 Cr+ Deployed | 749 Investors | CEO @ M</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/pritpalmirus" target="_blank" class="linkedin-link">&#x1F517; pritpalmirus</a></td>
+    <td>
+      <div class="opener-text">Hi Pritpal, I came across your profile and was impressed by your work at Mirus Global Real Estate. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Pritpal, I came across your profile and was impressed by your work at Mirus Global Real Estate. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="abu nahyan al nuaimi c.e.o | multi-award-winning dubai real estate consultancy | excellencies &amp; hnwis | guaranteed roi investments | family office expert dubai, united arab emirates">
+    <td class="row-num">18</td>
+    <td>
+      <div class="lead-name">Abu Nahyan Al nuaimi</div>
+      <div class="lead-headline">C.E.O | Multi-Award-Winning Dubai Real Estate Consultancy | Excellencies &amp; HNWIs | Guaranteed ROI Investments | Family O</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/abunahyanalnuaimi" target="_blank" class="linkedin-link">&#x1F517; abunahyanalnuaimi</a></td>
+    <td>
+      <div class="opener-text">Hi Abu, I came across your profile and was impressed by your work at AbuNahyan.com. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Abu, I came across your profile and was impressed by your work at AbuNahyan.com. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="muhammad qasim founder | ceo | serial entrepreneur | tech investor | prop-tech inventor | dubai luxury realtor | business leader | business development expert | global growth leader | mentor | trainer dubai, united arab emirates">
+    <td class="row-num">19</td>
+    <td>
+      <div class="lead-name">Muhammad Qasim</div>
+      <div class="lead-headline">Founder | CEO | Serial Entrepreneur | Tech Investor | Prop-tech Inventor | Dubai Luxury Realtor | Business Leader | Busi</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/qasim-zulfiqar99" target="_blank" class="linkedin-link">&#x1F517; qasim-zulfiqar99</a></td>
+    <td>
+      <div class="opener-text">Hi Muhammad, I came across your profile and was impressed by your work at E-BROKER. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Muhammad, I came across your profile and was impressed by your work at E-BROKER. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="smita fizel helping women build generational wealth through dubai real estate investment | ex-corporate leader adidas em | hult mba | dubai dubai, united arab emirates">
+    <td class="row-num">20</td>
+    <td>
+      <div class="lead-name">Smita Fizel</div>
+      <div class="lead-headline">Helping Women Build Generational Wealth through Dubai Real Estate Investment | Ex-Corporate Leader adidas EM | Hult MBA </div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/smitafizel" target="_blank" class="linkedin-link">&#x1F517; smitafizel</a></td>
+    <td>
+      <div class="opener-text">Hi Smita, I came across your profile and was impressed by your work at Eminence Real Estate. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Smita, I came across your profile and was impressed by your work at Eminence Real Estate. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="ismail al hammadi founder &amp; ceo | helping developers, investors &amp; institutions build strategic real estate futures dubai, united arab emirates">
+    <td class="row-num">21</td>
+    <td>
+      <div class="lead-name">Ismail Al Hammadi</div>
+      <div class="lead-headline">Founder &amp; CEO | Helping Developers, Investors &amp; Institutions Build Strategic Real Estate Futures</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/ismailalhammadi" target="_blank" class="linkedin-link">&#x1F517; ismailalhammadi</a></td>
+    <td>
+      <div class="opener-text">Hi Ismail, I came across your profile and was impressed by your work at 34 Real Estate Valuation. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Ismail, I came across your profile and was impressed by your work at 34 Real Estate Valuation. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="sami .n versatile ceo, entrepreneur, expert in wholesale, medical, food, oil, economic, energy, investments, infrastructure, experienced business strategist professional coach, highest ranking executive in the holding group 🛎️ dubai, dubai, united arab emirates">
+    <td class="row-num">22</td>
+    <td>
+      <div class="lead-name">Sami .N</div>
+      <div class="lead-headline">Versatile CEO, Entrepreneur, Expert in Wholesale, Medical, Food, Oil, Economic, Energy, Investments, Infrastructure, Exp</div>
+      <div class="lead-location">Dubai, Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/sami-n-b5544923b" target="_blank" class="linkedin-link">&#x1F517; sami-n-b5544923b</a></td>
+    <td>
+      <div class="opener-text">Hi Sami, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Sami, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="dr. deepak songra. bds 🏢dubai dental medical real estate | hnw investors | uk-trained dentist | healthcare m&amp;a | luxury real estate | dubaiesque | provident real estate | golden visa | petdentist founder dubai, united arab emirates">
+    <td class="row-num">23</td>
+    <td>
+      <div class="lead-name">Dr. Deepak Songra. BDS</div>
+      <div class="lead-headline">🏢Dubai Dental Medical Real Estate | HNW Investors | UK-Trained Dentist | Healthcare M&amp;A | Luxury Real Estate | Dubaiesqu</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/deepaksongra" target="_blank" class="linkedin-link">&#x1F517; deepaksongra</a></td>
+    <td>
+      <div class="opener-text">Hi Dr., I came across your profile and was impressed by your work at Provident Real Estate. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Dr., I came across your profile and was impressed by your work at Provident Real Estate. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="cristina palacios gonzález global capital connector | real estate &amp; alternative investments  | dubai &amp; other markets | strategic opportunities for family offices &amp; uhnw investors dubai, dubai, united arab emirates">
+    <td class="row-num">24</td>
+    <td>
+      <div class="lead-name">Cristina Palacios González</div>
+      <div class="lead-headline">Global Capital Connector | Real Estate &amp; Alternative Investments  | Dubai &amp; Other markets | Strategic Opportunities for </div>
+      <div class="lead-location">Dubai, Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/cristina-palacios-gonzalez" target="_blank" class="linkedin-link">&#x1F517; cristina-palacios-go</a></td>
+    <td>
+      <div class="opener-text">Hi Cristina, I came across your profile and was impressed by your work at Freelance | Self-Employed. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Cristina, I came across your profile and was impressed by your work at Freelance | Self-Employed. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="adrian niculescu hands‑on cmo for founders &amp; investors | serial entrepreneur &amp; investor | building offers, funnels &amp; growth systems that scale dubai, united arab emirates">
+    <td class="row-num">25</td>
+    <td>
+      <div class="lead-name">Adrian Niculescu</div>
+      <div class="lead-headline">Hands‑On CMO for Founders &amp; Investors | Serial Entrepreneur &amp; Investor | Building Offers, Funnels &amp; Growth Systems That </div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/adrianniculescucom" target="_blank" class="linkedin-link">&#x1F517; adrianniculescucom</a></td>
+    <td>
+      <div class="opener-text">Hi Adrian, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Adrian, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="barbara pizzi architect | environmental &amp; territorial systems | water • energy • food • human longevity dubai, united arab emirates">
+    <td class="row-num">26</td>
+    <td>
+      <div class="lead-name">Barbara Pizzi</div>
+      <div class="lead-headline">Architect | Environmental &amp; Territorial Systems | Water • Energy • Food • Human Longevity</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/barbarapizzi" target="_blank" class="linkedin-link">&#x1F517; barbarapizzi</a></td>
+    <td>
+      <div class="opener-text">Hi Barbara, came across your profile and found your background at Barbara Pizzi Architecture and Design really interesting. I work in Dubai&#x27;s luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Barbara, came across your profile and found your background at Barbara Pizzi Architecture and Design really interesting. I work in Dubai's luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="mojtaba asadian, mba founder at iopn and curious web3 innovator | shaping the future of the digital world dubai, united arab emirates">
+    <td class="row-num">27</td>
+    <td>
+      <div class="lead-name">Mojtaba Asadian, MBA</div>
+      <div class="lead-headline">Founder at IOPn and Curious Web3 Innovator | Shaping the Future of the Digital World</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/mojtaba-asadian" target="_blank" class="linkedin-link">&#x1F517; mojtaba-asadian</a></td>
+    <td>
+      <div class="opener-text">Hi Mojtaba, really interesting to see what you&#x27;re building at IOPn. I work in the luxury real estate space in Dubai and I&#x27;m always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Mojtaba, really interesting to see what you're building at IOPn. I work in the luxury real estate space in Dubai and I'm always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="armands murnieks visionary entrepreneur | investor | public speaker | building ecosystems &amp; empowering innovation dubai, united arab emirates">
+    <td class="row-num">28</td>
+    <td>
+      <div class="lead-name">Armands Murnieks</div>
+      <div class="lead-headline">Visionary Entrepreneur | Investor | Public Speaker | Building Ecosystems &amp; Empowering Innovation</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/armands-murnieks-3389a932" target="_blank" class="linkedin-link">&#x1F517; armands-murnieks-338</a></td>
+    <td>
+      <div class="opener-text">Hi Armands, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Armands, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="josh edwards 18 year old brand builder, investor, and founder dubai, united arab emirates">
+    <td class="row-num">29</td>
+    <td>
+      <div class="lead-name">Josh Edwards</div>
+      <div class="lead-headline">18 Year Old Brand Builder, Investor, and Founder</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/joshedwards7" target="_blank" class="linkedin-link">&#x1F517; joshedwards7</a></td>
+    <td>
+      <div class="opener-text">Hi Josh, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Josh, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="kashif nadeem ceo, infinite ville | architecting high-converting websites &amp; predictable revenue systems dubai, united arab emirates">
+    <td class="row-num">30</td>
+    <td>
+      <div class="lead-name">Kashif Nadeem</div>
+      <div class="lead-headline">CEO, Infinite Ville | Architecting High-Converting Websites &amp; Predictable Revenue Systems</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/kashif-nadeem-2bbb9b144" target="_blank" class="linkedin-link">&#x1F517; kashif-nadeem-2bbb9b</a></td>
+    <td>
+      <div class="opener-text">Hi Kashif, really interesting to see what you&#x27;re building at Infinite Ville. I work in the luxury real estate space in Dubai and I&#x27;m always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Kashif, really interesting to see what you're building at Infinite Ville. I work in the luxury real estate space in Dubai and I'm always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="dirk wagner gulf market growth &amp; execution partner | helping european &amp; gcc corporates turn strategy into traction across the uae, saudi arabia, oman &amp; qatar | founder &amp; ceo @ nine seven one global solutions 🇦🇪 dubai, united arab emirates">
+    <td class="row-num">31</td>
+    <td>
+      <div class="lead-name">Dirk Wagner</div>
+      <div class="lead-headline">Gulf Market Growth &amp; Execution Partner | Helping European &amp; GCC corporates turn strategy into traction across the UAE, S</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/dirk-wagner-971global" target="_blank" class="linkedin-link">&#x1F517; dirk-wagner-971globa</a></td>
+    <td>
+      <div class="opener-text">Hi Dirk, really interesting to see what you&#x27;re building at NINE SEVEN ONE Global Solutions. I work in the luxury real estate space in Dubai and I&#x27;m always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Dirk, really interesting to see what you're building at NINE SEVEN ONE Global Solutions. I work in the luxury real estate space in Dubai and I'm always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="brokers" data-search="kirsten albright i help founders and business owners raise investment and get funded dubai, united arab emirates">
+    <td class="row-num">32</td>
+    <td>
+      <div class="lead-name">Kirsten Albright</div>
+      <div class="lead-headline">I help founders and business owners raise investment and get funded</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge brokers">Real Estate Brokers</span></td>
+    <td><a href="https://www.linkedin.com/in/kirsten-albright-7652272" target="_blank" class="linkedin-link">&#x1F517; kirsten-albright-765</a></td>
+    <td>
+      <div class="opener-text">Hi Kirsten, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Kirsten, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="brokers" data-search="joanna savage private advisor | luxury assets, mobility &amp; capital deployment dubai, united arab emirates">
+    <td class="row-num">33</td>
+    <td>
+      <div class="lead-name">Joanna Savage</div>
+      <div class="lead-headline">Private Advisor | Luxury Assets, Mobility &amp; Capital Deployment</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge brokers">Real Estate Brokers</span></td>
+    <td><a href="https://www.linkedin.com/in/joanna-savage" target="_blank" class="linkedin-link">&#x1F517; joanna-savage</a></td>
+    <td>
+      <div class="opener-text">Hi Joanna, I came across your profile and was impressed by your work at Joannasavage.com. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Joanna, I came across your profile and was impressed by your work at Joannasavage.com. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="laaleen sukhera communications | editorial content | cross-cultural intelligence | intercultural narratives | native us/uk english storyteller + editor + speaker + author | event host | connector | community builder |📍dubai-riyadh-emea dubai, united arab emirates">
+    <td class="row-num">34</td>
+    <td>
+      <div class="lead-name">Laaleen Sukhera</div>
+      <div class="lead-headline">Communications | Editorial Content | Cross-Cultural Intelligence | Intercultural Narratives | Native US/UK English Story</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/laaleen" target="_blank" class="linkedin-link">&#x1F517; laaleen</a></td>
+    <td>
+      <div class="opener-text">Hi Laaleen, came across your profile and found your background at Flint Culture really interesting. I work in Dubai&#x27;s luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Laaleen, came across your profile and found your background at Flint Culture really interesting. I work in Dubai's luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="shireen kapoor strategic legal counsel for global founders | dual licensed lawyer | difc practitioner  | founder, ask consultancy| arbitrator &amp; mediator dubai, united arab emirates">
+    <td class="row-num">35</td>
+    <td>
+      <div class="lead-name">Shireen Kapoor</div>
+      <div class="lead-headline">Strategic Legal Counsel for Global Founders | Dual Licensed Lawyer | DIFC Practitioner  | Founder, ASK Consultancy| Arbi</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/shireen-kapoor-a2b34184" target="_blank" class="linkedin-link">&#x1F517; shireen-kapoor-a2b34</a></td>
+    <td>
+      <div class="opener-text">Hi Shireen, I came across your profile and was impressed by your work at ASK Consultancy. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Shireen, I came across your profile and was impressed by your work at ASK Consultancy. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="george elias #realestate #investments #hospitality #emea dubai, united arab emirates">
+    <td class="row-num">36</td>
+    <td>
+      <div class="lead-name">George Elias</div>
+      <div class="lead-headline">#RealEstate #Investments #Hospitality #EMEA</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/george-elias-b3a76278" target="_blank" class="linkedin-link">&#x1F517; george-elias-b3a7627</a></td>
+    <td>
+      <div class="opener-text">Hi George, I came across your profile and was impressed by your work at GBB Venture. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi George, I came across your profile and was impressed by your work at GBB Venture. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="paul houlsby ceo and founder at the perfume movement dubai, united arab emirates">
+    <td class="row-num">37</td>
+    <td>
+      <div class="lead-name">Paul Houlsby</div>
+      <div class="lead-headline">CEO and Founder at The Perfume Movement</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/paul-houlsby" target="_blank" class="linkedin-link">&#x1F517; paul-houlsby</a></td>
+    <td>
+      <div class="opener-text">Hi Paul, really interesting to see what you&#x27;re building at The Perfume Movement. I work in the luxury real estate space in Dubai and I&#x27;m always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Paul, really interesting to see what you're building at The Perfume Movement. I work in the luxury real estate space in Dubai and I'm always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="waqar hyder c. founder &amp;  ceo dubai, united arab emirates">
+    <td class="row-num">38</td>
+    <td>
+      <div class="lead-name">WAQAR HYDER C.</div>
+      <div class="lead-headline">Founder &amp;  CEO</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/waqar-hyder-c-4a326330" target="_blank" class="linkedin-link">&#x1F517; waqar-hyder-c-4a3263</a></td>
+    <td>
+      <div class="opener-text">Hi WAQAR, really interesting to see what you&#x27;re building at SADAT HAYDER FOR ACCOUNTING AND TAX. I work in the luxury real estate space in Dubai and I&#x27;m always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi WAQAR, really interesting to see what you're building at SADAT HAYDER FOR ACCOUNTING AND TAX. I work in the luxury real estate space in Dubai and I'm always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="avinash wadhwa generalist | thinker | business consultant | entrepreneur | multipotentialite | mentor dubai, united arab emirates">
+    <td class="row-num">39</td>
+    <td>
+      <div class="lead-name">Avinash Wadhwa</div>
+      <div class="lead-headline">Generalist | Thinker | Business Consultant | Entrepreneur | Multipotentialite | Mentor</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/avinashwadhwa" target="_blank" class="linkedin-link">&#x1F517; avinashwadhwa</a></td>
+    <td>
+      <div class="opener-text">Hi Avinash, love seeing the entrepreneurial energy in Dubai — your work at Trawello Healthcare caught my eye. I&#x27;m in the design-led real estate space and always enjoy connecting with entrepreneurs who are building something meaningful here. Would be great to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Avinash, love seeing the entrepreneurial energy in Dubai — your work at Trawello Healthcare caught my eye. I'm in the design-led real estate space and always enjoy connecting with entrepreneurs who are building something meaningful here. Would be great to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="garry bahadur founder &amp; investor-readiness consultant | helping startups secure capital with my 10-point funding framework dubai, united arab emirates">
+    <td class="row-num">40</td>
+    <td>
+      <div class="lead-name">Garry Bahadur</div>
+      <div class="lead-headline">Founder &amp; Investor-Readiness Consultant | Helping Startups Secure Capital with My 10-Point Funding Framework</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/garry-bahadur-6112b2282" target="_blank" class="linkedin-link">&#x1F517; garry-bahadur-6112b2</a></td>
+    <td>
+      <div class="opener-text">Hi Garry, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Garry, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="michael perschke interim ceo - seed investor - multiple board member &amp; advisor | business partner, founder mentor - own family office with cleantech investments dubai, united arab emirates">
+    <td class="row-num">41</td>
+    <td>
+      <div class="lead-name">Michael Perschke</div>
+      <div class="lead-headline">Interim CEO - Seed Investor - Multiple Board Member &amp; Advisor | Business Partner, Founder Mentor - Own Family Office wit</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/michaelperschke1" target="_blank" class="linkedin-link">&#x1F517; michaelperschke1</a></td>
+    <td>
+      <div class="opener-text">Hi Michael, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Michael, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="brokers" data-search="sinan yiter empire city real estate l.l.c, investment strategy advisory, highest roi real estate offers, analytics and market forecast for the uae real estate sector, mortgage services dubai, united arab emirates">
+    <td class="row-num">42</td>
+    <td>
+      <div class="lead-name">Sinan Yiter</div>
+      <div class="lead-headline">Empire City Real Estate L.L.C, Investment strategy advisory, Highest ROI real estate offers, Analytics and market foreca</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge brokers">Real Estate Brokers</span></td>
+    <td><a href="https://www.linkedin.com/in/sinan-yiter-115571149" target="_blank" class="linkedin-link">&#x1F517; sinan-yiter-11557114</a></td>
+    <td>
+      <div class="opener-text">Hi Sinan, I came across your profile and was impressed by your work at Empire City Real Estate L.L.C. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Sinan, I came across your profile and was impressed by your work at Empire City Real Estate L.L.C. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="vladimir zhadan serial entrepreneur | founder &amp; ceo at royal box &amp; fit dubai, united arab emirates">
+    <td class="row-num">43</td>
+    <td>
+      <div class="lead-name">Vladimir Zhadan</div>
+      <div class="lead-headline">Serial Entrepreneur | Founder &amp; CEO at Royal Box &amp; Fit</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/vladimirzhadan" target="_blank" class="linkedin-link">&#x1F517; vladimirzhadan</a></td>
+    <td>
+      <div class="opener-text">Hi Vladimir, really interesting to see what you&#x27;re building at Royal Box&amp;Fit. I work in the luxury real estate space in Dubai and I&#x27;m always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Vladimir, really interesting to see what you're building at Royal Box&Fit. I work in the luxury real estate space in Dubai and I'm always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="asiri kirindage principal at rv capital | private equity | abu dhabi abu dhabi emirate, united arab emirates">
+    <td class="row-num">44</td>
+    <td>
+      <div class="lead-name">Asiri Kirindage</div>
+      <div class="lead-headline">Principal at RV Capital | Private Equity | Abu Dhabi</div>
+      <div class="lead-location">Abu Dhabi Emirate, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/asirikirindage" target="_blank" class="linkedin-link">&#x1F517; asirikirindage</a></td>
+    <td>
+      <div class="opener-text">Hi Asiri, I came across your profile and was impressed by your work at RV Capital. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Asiri, I came across your profile and was impressed by your work at RV Capital. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="hemant p. global business leader l 5x business growth strategist # luxury real estate trader &amp; investor # millionaires apex founder # technologist # coai - chief of ai # people practioner dubai, united arab emirates">
+    <td class="row-num">45</td>
+    <td>
+      <div class="lead-name">Hemant P.</div>
+      <div class="lead-headline">Global Business Leader l 5X Business Growth Strategist # Luxury Real Estate Trader &amp; Investor # Millionaires Apex Founde</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/hemantrulzz" target="_blank" class="linkedin-link">&#x1F517; hemantrulzz</a></td>
+    <td>
+      <div class="opener-text">Hi Hemant, I came across your profile and was impressed by your work at Black Field Properties. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Hemant, I came across your profile and was impressed by your work at Black Field Properties. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="blanca hindle international principal | 20+ years shaping minds in the usa &amp; uae | designing future-ready education systems dubai, united arab emirates">
+    <td class="row-num">46</td>
+    <td>
+      <div class="lead-name">Blanca Hindle</div>
+      <div class="lead-headline">International Principal | 20+ Years shaping minds in the USA &amp; UAE | Designing future-ready education systems</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/blanca-r-hindle" target="_blank" class="linkedin-link">&#x1F517; blanca-r-hindle</a></td>
+    <td>
+      <div class="opener-text">Hi Blanca, came across your profile and found your background at Clarion School really interesting. I work in Dubai&#x27;s luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Blanca, came across your profile and found your background at Clarion School really interesting. I work in Dubai's luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="ola hassan founder &amp; ceo | level eleven consultancy fze
+international real estate advisor | investor &amp; jv specialist | driving wealth through strategic property investment 🇦🇪 🇦🇺 
+dubai base dubai, united arab emirates">
+    <td class="row-num">47</td>
+    <td>
+      <div class="lead-name">Ola Hassan</div>
+      <div class="lead-headline">Founder &amp; CEO | Level Eleven Consultancy FZE
+International Real Estate Advisor | Investor &amp; JV Specialist | Driving Weal</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/ola-hassan-44b507257" target="_blank" class="linkedin-link">&#x1F517; ola-hassan-44b507257</a></td>
+    <td>
+      <div class="opener-text">Hi Ola, I came across your profile and was impressed by your work at Home Sweet Home Real Estate Dubai. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Ola, I came across your profile and was impressed by your work at Home Sweet Home Real Estate Dubai. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="rocco carbone bespoke cybersecurity &amp; compliance for difc firms, hnwis &amp; family offices  | confidential. compliant. covered| uae-based, global reach dubai, united arab emirates">
+    <td class="row-num">48</td>
+    <td>
+      <div class="lead-name">Rocco Carbone</div>
+      <div class="lead-headline">Bespoke Cybersecurity &amp; Compliance for DIFC Firms, HNWIs &amp; Family Offices  | Confidential. Compliant. Covered| UAE-Based</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/roccocarbone" target="_blank" class="linkedin-link">&#x1F517; roccocarbone</a></td>
+    <td>
+      <div class="opener-text">Hi Rocco, came across your profile and found your background at GCYBR Consulting LTD really interesting. I work in Dubai&#x27;s luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Rocco, came across your profile and found your background at GCYBR Consulting LTD really interesting. I work in Dubai's luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="brokers" data-search="reza jilani dubai luxury real estate strategist | strategic investment advisory | rera licensed | capital &amp; portfolio focused dubai, united arab emirates">
+    <td class="row-num">49</td>
+    <td>
+      <div class="lead-name">Reza Jilani</div>
+      <div class="lead-headline">Dubai Luxury Real Estate Strategist | Strategic Investment Advisory | RERA Licensed | Capital &amp; Portfolio Focused</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge brokers">Real Estate Brokers</span></td>
+    <td><a href="https://www.linkedin.com/in/reza-jilani-6b4583279" target="_blank" class="linkedin-link">&#x1F517; reza-jilani-6b458327</a></td>
+    <td>
+      <div class="opener-text">Hi Reza, I came across your profile and was impressed by your work at New Way Real Estate. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Reza, I came across your profile and was impressed by your work at New Way Real Estate. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="charles mardon ceo &amp; founder, sovereign wealth | leading wealth strategist, angel investor &amp; venture capitalist | empowering you to achieve your financial goals | unique solutions for wealth management | together we’ll prosper dubai, united arab emirates">
+    <td class="row-num">50</td>
+    <td>
+      <div class="lead-name">Charles Mardon</div>
+      <div class="lead-headline">CEO &amp; Founder, Sovereign Wealth | Leading Wealth Strategist, Angel Investor &amp; Venture Capitalist | Empowering You to Ach</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/charlesmardon" target="_blank" class="linkedin-link">&#x1F517; charlesmardon</a></td>
+    <td>
+      <div class="opener-text">Hi Charles, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Charles, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="mohhamed m. captain on b737 ng , founder &amp; ceo at vyne global fortunes investment co llc | fund raising , alternative investments ,driving growth and profitability for hni and uhni | aum $72m | raised over usd 300m dubai, united arab emirates">
+    <td class="row-num">51</td>
+    <td>
+      <div class="lead-name">Mohhamed M.</div>
+      <div class="lead-headline">Captain on B737 NG , Founder &amp; CEO at Vyne Global Fortunes Investment Co LLC | Fund Raising , Alternative Investments ,D</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/mohhamedmoinuddinn" target="_blank" class="linkedin-link">&#x1F517; mohhamedmoinuddinn</a></td>
+    <td>
+      <div class="opener-text">Hi Mohhamed, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Mohhamed, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="amina el bakkali 🇵🇸 tech startups | emiratization | saudization dubai, united arab emirates">
+    <td class="row-num">52</td>
+    <td>
+      <div class="lead-name">Amina El Bakkali 🇵🇸</div>
+      <div class="lead-headline">Tech startups | Emiratization | Saudization</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/aminaelbakkali" target="_blank" class="linkedin-link">&#x1F517; aminaelbakkali</a></td>
+    <td>
+      <div class="opener-text">Hi Amina, love seeing the entrepreneurial energy in Dubai — your work at Talent Seed caught my eye. I&#x27;m in the design-led real estate space and always enjoy connecting with entrepreneurs who are building something meaningful here. Would be great to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Amina, love seeing the entrepreneurial energy in Dubai — your work at Talent Seed caught my eye. I'm in the design-led real estate space and always enjoy connecting with entrepreneurs who are building something meaningful here. Would be great to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="brokers" data-search="rim hannachi sales manager dubai, dubai, united arab emirates">
+    <td class="row-num">53</td>
+    <td>
+      <div class="lead-name">Rim Hannachi</div>
+      <div class="lead-headline">Sales manager</div>
+      <div class="lead-location">Dubai, Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge brokers">Real Estate Brokers</span></td>
+    <td><a href="https://www.linkedin.com/in/rim-hannachi-b001992b6" target="_blank" class="linkedin-link">&#x1F517; rim-hannachi-b001992</a></td>
+    <td>
+      <div class="opener-text">Hi Rim, I came across your profile and was impressed by your work at AX CAPITAL Real Estate. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Rim, I came across your profile and was impressed by your work at AX CAPITAL Real Estate. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="marcel tesla designing ai-driven decision &amp; capital infrastructure | sovereign systems | ownership architecture | gcc ↔ europe dubai, united arab emirates">
+    <td class="row-num">54</td>
+    <td>
+      <div class="lead-name">Marcel Tesla</div>
+      <div class="lead-headline">Designing AI-Driven Decision &amp; Capital Infrastructure | Sovereign Systems | Ownership Architecture | GCC ↔ Europe</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/marcel-tesla-46895036" target="_blank" class="linkedin-link">&#x1F517; marcel-tesla-4689503</a></td>
+    <td>
+      <div class="opener-text">Hi Marcel, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Marcel, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="brad taylor - dubai technology founder | investor | dubai-based | director of a multi-jurisdictional private family-office group. dubai, united arab emirates">
+    <td class="row-num">55</td>
+    <td>
+      <div class="lead-name">Brad Taylor - Dubai</div>
+      <div class="lead-headline">Technology Founder | Investor | Dubai-based | Director of a multi-jurisdictional private family-office group.</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/bradtaylordubai" target="_blank" class="linkedin-link">&#x1F517; bradtaylordubai</a></td>
+    <td>
+      <div class="opener-text">Hi Brad, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Brad, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="ala&#x27;a abu ameereh chief financial officer &amp; head of procurement | strategic cfo | driving institutional growth &amp; financial excellence in the gcc | expert in cost optimization &amp; performance. dubai, united arab emirates">
+    <td class="row-num">56</td>
+    <td>
+      <div class="lead-name">Ala&#x27;a Abu Ameereh</div>
+      <div class="lead-headline">Chief Financial Officer &amp; Head of Procurement | Strategic CFO | Driving Institutional Growth &amp; Financial Excellence in t</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/ala-a-abu-ameereh-388a9933" target="_blank" class="linkedin-link">&#x1F517; ala-a-abu-ameereh-38</a></td>
+    <td>
+      <div class="opener-text">Hi Ala&#x27;a, really interesting to see what you&#x27;re building at Business Owner. I work in the luxury real estate space in Dubai and I&#x27;m always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Ala'a, really interesting to see what you're building at Business Owner. I work in the luxury real estate space in Dubai and I'm always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="dom h torun  ☁️ sales director @ dircel &amp; wolf-tech | lead cyber security consultant dubai, united arab emirates">
+    <td class="row-num">57</td>
+    <td>
+      <div class="lead-name">Dom H Torun  ☁️</div>
+      <div class="lead-headline">Sales Director @ DirCel &amp; Wolf-Tech | Lead Cyber Security Consultant</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/dom-h-torun-☁️-86171425a" target="_blank" class="linkedin-link">&#x1F517; dom-h-torun-☁️-86171</a></td>
+    <td>
+      <div class="opener-text">Hi Dom, came across your profile and found your background at Dircel really interesting. I work in Dubai&#x27;s luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Dom, came across your profile and found your background at Dircel really interesting. I work in Dubai's luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="madjid mohammadreza khatibzadeh senior funder @ tolou alshams gold refinery dubai, united arab emirates">
+    <td class="row-num">58</td>
+    <td>
+      <div class="lead-name">Madjid Mohammadreza Khatibzadeh</div>
+      <div class="lead-headline">Senior Funder @ Tolou AlShams Gold Refinery</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/madjid-mohammadreza-khatibzadeh-20ba13301" target="_blank" class="linkedin-link">&#x1F517; madjid-mohammadreza-</a></td>
+    <td>
+      <div class="opener-text">Hi Madjid, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Madjid, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="brokers" data-search="jason k. taleb investment property specialist in the uae | expert in uae real estate &amp; investor strategies 
+
+institutional project funding&amp;
+
+asset structuring dubai, united arab emirates">
+    <td class="row-num">59</td>
+    <td>
+      <div class="lead-name">Jason K. Taleb</div>
+      <div class="lead-headline">Investment Property Specialist in the UAE | Expert in UAE Real Estate &amp; Investor Strategies 
+
+Institutional Project Fund</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge brokers">Real Estate Brokers</span></td>
+    <td><a href="https://www.linkedin.com/in/jason-k-taleb-2637602" target="_blank" class="linkedin-link">&#x1F517; jason-k-taleb-263760</a></td>
+    <td>
+      <div class="opener-text">Hi Jason, I came across your profile and was impressed by your work at Inside Realty. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Jason, I came across your profile and was impressed by your work at Inside Realty. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="amir atmane mciob pmp® miccp commercial management i facade specialty i commercial strategy i p&amp;l ownership l contract &amp; risk management i strategic negotiations i construction manager i construction claims practitioner  i independent contractor. dubai, united arab emirates">
+    <td class="row-num">60</td>
+    <td>
+      <div class="lead-name">Amir Atmane MCIOB PMP® MICCP</div>
+      <div class="lead-headline">Commercial management I Facade specialty I Commercial Strategy I P&amp;L Ownership l Contract &amp; Risk Management I Strategic </div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/amir-atmane-mciob-pmp®-miccp-81b3672b" target="_blank" class="linkedin-link">&#x1F517; amir-atmane-mciob-pm</a></td>
+    <td>
+      <div class="opener-text">Hi Amir, came across your profile and found your background at Cetula really interesting. I work in Dubai&#x27;s luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Amir, came across your profile and found your background at Cetula really interesting. I work in Dubai's luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="paul b. building ai systems for construction businesses to save time and money—documenting in public what works and what doesn’t dubai, united arab emirates">
+    <td class="row-num">61</td>
+    <td>
+      <div class="lead-name">Paul B.</div>
+      <div class="lead-headline">Building AI systems for construction businesses to save time and money—documenting in public what works and what doesn’t</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/elitetimefreedom" target="_blank" class="linkedin-link">&#x1F517; elitetimefreedom</a></td>
+    <td>
+      <div class="opener-text">Hi Paul, came across your profile and found your background at Elite Time Freedom Method really interesting. I work in Dubai&#x27;s luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Paul, came across your profile and found your background at Elite Time Freedom Method really interesting. I work in Dubai's luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="mahmoud radaideh ceo / chief commercial officer | real estate development &amp; investment | growth strategy, capital partnerships &amp; revenue optimization dubai, united arab emirates">
+    <td class="row-num">62</td>
+    <td>
+      <div class="lead-name">Mahmoud Radaideh</div>
+      <div class="lead-headline">CEO / Chief Commercial Officer | Real Estate Development &amp; Investment | Growth Strategy, Capital Partnerships &amp; Revenue </div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/mahmoud-radaideh1" target="_blank" class="linkedin-link">&#x1F517; mahmoud-radaideh1</a></td>
+    <td>
+      <div class="opener-text">Hi Mahmoud, I came across your profile and was impressed by your work at ALCA Royal Investment. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Mahmoud, I came across your profile and was impressed by your work at ALCA Royal Investment. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="brokers" data-search="steven hockley dubai real estate broker | delivering data‑driven guidance for confident property decisions dubai, united arab emirates">
+    <td class="row-num">63</td>
+    <td>
+      <div class="lead-name">Steven Hockley</div>
+      <div class="lead-headline">Dubai Real Estate Broker | Delivering data‑driven guidance for confident property decisions</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge brokers">Real Estate Brokers</span></td>
+    <td><a href="https://www.linkedin.com/in/steven-hockley-98031375" target="_blank" class="linkedin-link">&#x1F517; steven-hockley-98031</a></td>
+    <td>
+      <div class="opener-text">Hi Steven, I came across your profile and was impressed by your work at Hyde Real Estate. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Steven, I came across your profile and was impressed by your work at Hyde Real Estate. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="iqbal mem ceo &amp; founder @ mbank |
+equity • debts • fof dubai, united arab emirates">
+    <td class="row-num">64</td>
+    <td>
+      <div class="lead-name">Iqbal MEM</div>
+      <div class="lead-headline">CEO &amp; Founder @ mBank |
+Equity • Debts • FoF</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/iqbalmem" target="_blank" class="linkedin-link">&#x1F517; iqbalmem</a></td>
+    <td>
+      <div class="opener-text">Hi Iqbal, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Iqbal, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="lucas pulaski real estate investor director @ harrods real estate | working with investors dubai, dubai, united arab emirates">
+    <td class="row-num">65</td>
+    <td>
+      <div class="lead-name">Lucas Pulaski</div>
+      <div class="lead-headline">Real Estate Investor Director @ Harrods Real Estate | Working with Investors</div>
+      <div class="lead-location">Dubai, Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/lucas-pulaski-726bb4342" target="_blank" class="linkedin-link">&#x1F517; lucas-pulaski-726bb4</a></td>
+    <td>
+      <div class="opener-text">Hi Lucas, I came across your profile and was impressed by your work at Harrods Real Estate. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Lucas, I came across your profile and was impressed by your work at Harrods Real Estate. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="sean rahimi uae-sweden trade advocate @ sentry risk dubai, united arab emirates">
+    <td class="row-num">66</td>
+    <td>
+      <div class="lead-name">Sean Rahimi</div>
+      <div class="lead-headline">UAE-Sweden Trade Advocate @ Sentry Risk</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/seanrahimi" target="_blank" class="linkedin-link">&#x1F517; seanrahimi</a></td>
+    <td>
+      <div class="opener-text">Hi Sean, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Sean, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="salam ankawi van showroomvloer naar ondernemen en vastgoed in dubai.
+nu help ik bedrijven groeien met hetzelfde systeem dat mij vrijheid gaf.
+
+👉 plan jouw gesprek via de knop in mijn profiel dubai, united arab emirates">
+    <td class="row-num">67</td>
+    <td>
+      <div class="lead-name">Salam Ankawi</div>
+      <div class="lead-headline">Van showroomvloer naar ondernemen en vastgoed in Dubai.
+Nu help ik bedrijven groeien met hetzelfde systeem dat mij vrijh</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/salam-ankawi" target="_blank" class="linkedin-link">&#x1F517; salam-ankawi</a></td>
+    <td>
+      <div class="opener-text">Hi Salam, came across your profile and found your background at Ventrosa Media really interesting. I work in Dubai&#x27;s luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Salam, came across your profile and found your background at Ventrosa Media really interesting. I work in Dubai's luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="brokers" data-search="tawfeeq ilahi luxury property expert | investment consultant | specializing in high-value real estate &amp; wealth growth in dubai dubai, united arab emirates">
+    <td class="row-num">68</td>
+    <td>
+      <div class="lead-name">Tawfeeq Ilahi</div>
+      <div class="lead-headline">Luxury Property Expert | Investment Consultant | Specializing in High-Value Real Estate &amp; Wealth Growth in Dubai</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge brokers">Real Estate Brokers</span></td>
+    <td><a href="https://www.linkedin.com/in/tawfeeq-ilahi-31844245" target="_blank" class="linkedin-link">&#x1F517; tawfeeq-ilahi-318442</a></td>
+    <td>
+      <div class="opener-text">Hi Tawfeeq, I came across your profile and was impressed by your work at Metropolitan Premium Properties. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Tawfeeq, I came across your profile and was impressed by your work at Metropolitan Premium Properties. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="ali alkhawlani founder &amp; executive chairman – t.f.g fze | structured trade finance | sblc  - lc &amp; bank guarantees | enabling secure international transactions dubai, dubai, united arab emirates">
+    <td class="row-num">69</td>
+    <td>
+      <div class="lead-name">ALi Alkhawlani</div>
+      <div class="lead-headline">Founder &amp; Executive Chairman – T.F.G FZE | Structured Trade Finance | SBLC  - LC &amp; Bank Guarantees | Enabling Secure Int</div>
+      <div class="lead-location">Dubai, Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/ali-alkhawlani-992270205" target="_blank" class="linkedin-link">&#x1F517; ali-alkhawlani-99227</a></td>
+    <td>
+      <div class="opener-text">Hi ALi, really interesting to see what you&#x27;re building at T.F.G FZE. I work in the luxury real estate space in Dubai and I&#x27;m always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi ALi, really interesting to see what you're building at T.F.G FZE. I work in the luxury real estate space in Dubai and I'm always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="mark ackerman partner @ tquila | technology venture, growth, talent, board member, investor dubai, united arab emirates">
+    <td class="row-num">70</td>
+    <td>
+      <div class="lead-name">Mark Ackerman</div>
+      <div class="lead-headline">Partner @ Tquila | Technology Venture, Growth, Talent, Board Member, Investor</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/markackerman" target="_blank" class="linkedin-link">&#x1F517; markackerman</a></td>
+    <td>
+      <div class="opener-text">Hi Mark, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Mark, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="sujith menon founder &amp; managing director @ uae corporate real estate | real estate transactions dubai, united arab emirates">
+    <td class="row-num">71</td>
+    <td>
+      <div class="lead-name">Sujith Menon</div>
+      <div class="lead-headline">Founder &amp; Managing Director @ UAE Corporate Real Estate | Real Estate Transactions</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/sujith4resolutions" target="_blank" class="linkedin-link">&#x1F517; sujith4resolutions</a></td>
+    <td>
+      <div class="opener-text">Hi Sujith, I came across your profile and was impressed by your work at Sasya Spaces. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Sujith, I came across your profile and was impressed by your work at Sasya Spaces. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="mollie powell founder | ceo | managing director | pink camel recruitment | pink camel jobsite | 130k+ followers 💕🐪 dubai, united arab emirates">
+    <td class="row-num">72</td>
+    <td>
+      <div class="lead-name">Mollie Powell</div>
+      <div class="lead-headline">Founder | CEO | Managing Director | Pink Camel Recruitment | Pink Camel Jobsite | 130k+ followers 💕🐪</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/molliepowell123" target="_blank" class="linkedin-link">&#x1F517; molliepowell123</a></td>
+    <td>
+      <div class="opener-text">Hi Mollie, really interesting to see what you&#x27;re building at Pink Camel Recruitment. I work in the luxury real estate space in Dubai and I&#x27;m always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Mollie, really interesting to see what you're building at Pink Camel Recruitment. I work in the luxury real estate space in Dubai and I'm always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="brokers" data-search="chanel mistry real estate broker | dubai marina &amp; jbr specialist | off plan dubai, united arab emirates">
+    <td class="row-num">73</td>
+    <td>
+      <div class="lead-name">Chanel Mistry</div>
+      <div class="lead-headline">Real Estate Broker | Dubai Marina &amp; JBR Specialist | Off Plan</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge brokers">Real Estate Brokers</span></td>
+    <td><a href="https://www.linkedin.com/in/chanelmistry" target="_blank" class="linkedin-link">&#x1F517; chanelmistry</a></td>
+    <td>
+      <div class="opener-text">Hi Chanel, I came across your profile and was impressed by your work at White &amp; Co Real Estate LLC. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Chanel, I came across your profile and was impressed by your work at White & Co Real Estate LLC. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="rushikesh subbanwad fueling brand visibility with visual content | ai powered video editor, motion graphics &amp; graphic designer | gen ai, web3 &amp; film enthusiast 🤖 dubai, united arab emirates">
+    <td class="row-num">74</td>
+    <td>
+      <div class="lead-name">Rushikesh Subbanwad</div>
+      <div class="lead-headline">Fueling Brand Visibility with Visual Content | AI Powered Video Editor, Motion Graphics &amp; Graphic Designer | Gen AI, Web</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/rushikeshsubbanwad" target="_blank" class="linkedin-link">&#x1F517; rushikeshsubbanwad</a></td>
+    <td>
+      <div class="opener-text">Hi Rushikesh, came across your profile and found your background at YouTube really interesting. I work in Dubai&#x27;s luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Rushikesh, came across your profile and found your background at YouTube really interesting. I work in Dubai's luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="james robbins ‘ai whisperer’ 
+
+&amp; experienced cio / cdo / cto / coo / ned / ai coach / proposition consultancy with 20 years boardroom experience. dubai, united arab emirates">
+    <td class="row-num">75</td>
+    <td>
+      <div class="lead-name">James Robbins</div>
+      <div class="lead-headline">‘AI Whisperer’ 
+
+&amp; experienced CIO / CDO / CTO / COO / NED / AI Coach / Proposition Consultancy with 20 years boardroom </div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/robbinsjb" target="_blank" class="linkedin-link">&#x1F517; robbinsjb</a></td>
+    <td>
+      <div class="opener-text">Hi James, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi James, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="abe drogba jose magloire zaman chairman at okez holding  | co founder and chairman of the board of the arab afro business council | chairman of groupe zaman.sa | consultant in investments | international business engineer | project manager dubai, united arab emirates">
+    <td class="row-num">76</td>
+    <td>
+      <div class="lead-name">Abe drogba jose magloire ZAMAN</div>
+      <div class="lead-headline">CHAIRMAN at OKEZ Holding  | Co Founder and Chairman of the Board of the ARAB AFRO BUSINESS COUNCIL | Chairman of GROUPE </div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/abedrogbazaman" target="_blank" class="linkedin-link">&#x1F517; abedrogbazaman</a></td>
+    <td>
+      <div class="opener-text">Hi Abe, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Abe, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="vitaly barnas owner | +100k n1 real estate hub dubai | advertising, db dubai, dubai, united arab emirates">
+    <td class="row-num">77</td>
+    <td>
+      <div class="lead-name">Vitaly Barnas</div>
+      <div class="lead-headline">Owner | +100K N1 real estate HUB Dubai | Advertising, DB</div>
+      <div class="lead-location">Dubai, Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/n1dubai" target="_blank" class="linkedin-link">&#x1F517; n1dubai</a></td>
+    <td>
+      <div class="opener-text">Hi Vitaly, I came across your profile and was impressed by your work at N1 real estate HUB Dubai. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Vitaly, I came across your profile and was impressed by your work at N1 real estate HUB Dubai. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="dr. walter l. kuehnlein engineering decision support for energy systems | founder of nrg.vision | board member | university lecturer dubai, united arab emirates">
+    <td class="row-num">78</td>
+    <td>
+      <div class="lead-name">Dr. Walter L. Kuehnlein</div>
+      <div class="lead-headline">Engineering decision support for energy systems | Founder of NRG.Vision | Board Member | University Lecturer</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/dr-walter-l-kuehnlein-87949120" target="_blank" class="linkedin-link">&#x1F517; dr-walter-l-kuehnlei</a></td>
+    <td>
+      <div class="opener-text">Hi Dr., your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Dr., your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="ahmad al rais property management ,group ceo, entrepreneur dubai, united arab emirates">
+    <td class="row-num">79</td>
+    <td>
+      <div class="lead-name">Ahmad Al rais</div>
+      <div class="lead-headline">Property management ,Group CEO, Entrepreneur</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/ahmad-al-rais-99b629147" target="_blank" class="linkedin-link">&#x1F517; ahmad-al-rais-99b629</a></td>
+    <td>
+      <div class="opener-text">Hi Ahmad, I came across your profile and was impressed by your work at Abdul Noor Al Rais Group. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Ahmad, I came across your profile and was impressed by your work at Abdul Noor Al Rais Group. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="alessandro turco owner and ceo of the sparkling squirrels &amp; co. dubai, united arab emirates">
+    <td class="row-num">80</td>
+    <td>
+      <div class="lead-name">Alessandro Turco</div>
+      <div class="lead-headline">Owner and CEO of The Sparkling Squirrels &amp; Co.</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/alessandro-turco-63212833" target="_blank" class="linkedin-link">&#x1F517; alessandro-turco-632</a></td>
+    <td>
+      <div class="opener-text">Hi Alessandro, really interesting to see what you&#x27;re building at The Sparkling Squirrels &amp; Co.. I work in the luxury real estate space in Dubai and I&#x27;m always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Alessandro, really interesting to see what you're building at The Sparkling Squirrels & Co.. I work in the luxury real estate space in Dubai and I'm always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="dr. munir ahmad ch. group ceo office h.h sheikh abdulhakim al maktoum group holdings i v.c glory intel university usa i chairman aspire i m.d 1be. i president world business council i e.d saviors i ph.d i anthropologist i business savior dubai, united arab emirates">
+    <td class="row-num">81</td>
+    <td>
+      <div class="lead-name">Dr. Munir Ahmad Ch.</div>
+      <div class="lead-headline">Group CEO Office H.H Sheikh Abdulhakim Al Maktoum Group Holdings I V.C Glory Intel University USA I Chairman Aspire I M.</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/drmacmunir" target="_blank" class="linkedin-link">&#x1F517; drmacmunir</a></td>
+    <td>
+      <div class="opener-text">Hi Dr., really interesting to see what you&#x27;re building at Office of H.H Sheikh AbdulHakim Al Maktoum Group Holdings. I work in the luxury real estate space in Dubai and I&#x27;m always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Dr., really interesting to see what you're building at Office of H.H Sheikh AbdulHakim Al Maktoum Group Holdings. I work in the luxury real estate space in Dubai and I'm always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="arzan dandiwala self employed at g&amp;a corp dubai, united arab emirates">
+    <td class="row-num">82</td>
+    <td>
+      <div class="lead-name">Arzan Dandiwala</div>
+      <div class="lead-headline">Self Employed at G&amp;A corp</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/arzan-dandiwala-4aa462149" target="_blank" class="linkedin-link">&#x1F517; arzan-dandiwala-4aa4</a></td>
+    <td>
+      <div class="opener-text">Hi Arzan, your profile caught my attention — always great to connect with accomplished professionals in Dubai, United Arab Emirates. I&#x27;m in the luxury real estate space in Dubai and believe in building meaningful connections. Would love to have you in my network.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Arzan, your profile caught my attention — always great to connect with accomplished professionals in Dubai, United Arab Emirates. I'm in the luxury real estate space in Dubai and believe in building meaningful connections. Would love to have you in my network.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="nader bassit founder &amp; chairman nab group, orchestra real estate, liquid pearls, angel investor dubai, united arab emirates">
+    <td class="row-num">83</td>
+    <td>
+      <div class="lead-name">Nader Bassit</div>
+      <div class="lead-headline">Founder &amp; Chairman NAB Group, Orchestra Real Estate, Liquid Pearls, Angel Investor</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/nader-bassit-737ab011" target="_blank" class="linkedin-link">&#x1F517; nader-bassit-737ab01</a></td>
+    <td>
+      <div class="opener-text">Hi Nader, I came across your profile and was impressed by your work at NAB Group Egypt L.L.C. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Nader, I came across your profile and was impressed by your work at NAB Group Egypt L.L.C. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="evgeny f. founder, managing director at alphaberry capital crypto-fiat proprietary trading fund dubai, united arab emirates">
+    <td class="row-num">84</td>
+    <td>
+      <div class="lead-name">Evgeny F.</div>
+      <div class="lead-headline">Founder, Managing Director at AlphaBerry Capital crypto-fiat Proprietary Trading Fund</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/evgeny-f-b810b0b" target="_blank" class="linkedin-link">&#x1F517; evgeny-f-b810b0b</a></td>
+    <td>
+      <div class="opener-text">Hi Evgeny, I came across your profile and was impressed by your work at AlphaBerry Capital. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Evgeny, I came across your profile and was impressed by your work at AlphaBerry Capital. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="brokers" data-search="jawad ullah helping you find your dream property in dubai | experienced real estate advisor dubai, united arab emirates">
+    <td class="row-num">85</td>
+    <td>
+      <div class="lead-name">Jawad Ullah</div>
+      <div class="lead-headline">Helping You Find Your Dream Property in Dubai | Experienced Real Estate Advisor</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge brokers">Real Estate Brokers</span></td>
+    <td><a href="https://www.linkedin.com/in/jawad-ullah-99086230a" target="_blank" class="linkedin-link">&#x1F517; jawad-ullah-99086230</a></td>
+    <td>
+      <div class="opener-text">Hi Jawad, I came across your profile and was impressed by your work at Nova Capital Real Estate. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Jawad, I came across your profile and was impressed by your work at Nova Capital Real Estate. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="patrice evra investor, founder, activist, author, speaker, host. #ilovethisgame dubai, united arab emirates">
+    <td class="row-num">86</td>
+    <td>
+      <div class="lead-name">Patrice Evra</div>
+      <div class="lead-headline">Investor, Founder, Activist, Author, Speaker, Host. #ILoveThisGame</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/patriceevra" target="_blank" class="linkedin-link">&#x1F517; patriceevra</a></td>
+    <td>
+      <div class="opener-text">Hi Patrice, your background in investment really caught my eye — especially with how dynamic Dubai&#x27;s market has become. I&#x27;m in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Patrice, your background in investment really caught my eye — especially with how dynamic Dubai's market has become. I'm in the luxury real estate sector here and always enjoy connecting with people who have a sharp eye for opportunity. Would love to stay in touch.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="brokers" data-search="jodie black senior property broker -palm jumeirah specialist dubai, united arab emirates">
+    <td class="row-num">87</td>
+    <td>
+      <div class="lead-name">Jodie Black</div>
+      <div class="lead-headline">Senior Property Broker -Palm Jumeirah Specialist</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge brokers">Real Estate Brokers</span></td>
+    <td><a href="https://www.linkedin.com/in/jodie-black-211424111" target="_blank" class="linkedin-link">&#x1F517; jodie-black-21142411</a></td>
+    <td>
+      <div class="opener-text">Hi Jodie, I came across your profile and was impressed by your work at Hyde Real Estate. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Jodie, I came across your profile and was impressed by your work at Hyde Real Estate. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="dr. vitaly berezka ai × bim × construction | proptech &amp; contech leader | built &amp; scaled markets across mena, apac &amp; central asia | speaker | dr. eng. dubai, dubai, united arab emirates">
+    <td class="row-num">88</td>
+    <td>
+      <div class="lead-name">Dr. Vitaly Berezka</div>
+      <div class="lead-headline">AI × BIM × Construction | PropTech &amp; ConTech Leader | Built &amp; Scaled Markets Across MENA, APAC &amp; Central Asia | Speaker </div>
+      <div class="lead-location">Dubai, Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/dr-vitaly-berezka-79b3882b" target="_blank" class="linkedin-link">&#x1F517; dr-vitaly-berezka-79</a></td>
+    <td>
+      <div class="opener-text">Hi Dr., I came across your profile and was impressed by your work at THINKPROP. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Dr., I came across your profile and was impressed by your work at THINKPROP. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="brokers" data-search="meli̇h gazi̇ teti̇k international trade lawyer, real estate consultant dubai, united arab emirates">
+    <td class="row-num">89</td>
+    <td>
+      <div class="lead-name">MELİH GAZİ TETİK</div>
+      <div class="lead-headline">International Trade Lawyer, Real Estate Consultant</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge brokers">Real Estate Brokers</span></td>
+    <td><a href="https://www.linkedin.com/in/melih-gazi-tetik" target="_blank" class="linkedin-link">&#x1F517; melih-gazi-tetik</a></td>
+    <td>
+      <div class="opener-text">Hi MELİH, I came across your profile and was impressed by your work at Nouba Real Estate. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi MELİH, I came across your profile and was impressed by your work at Nouba Real Estate. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="brokers" data-search="kiren l. off-plan development specialist  | real estate | investment consultant dubai, united arab emirates">
+    <td class="row-num">90</td>
+    <td>
+      <div class="lead-name">Kiren L.</div>
+      <div class="lead-headline">Off-Plan Development Specialist  | Real Estate | Investment Consultant</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge brokers">Real Estate Brokers</span></td>
+    <td><a href="https://www.linkedin.com/in/kiren-l-536b48157" target="_blank" class="linkedin-link">&#x1F517; kiren-l-536b48157</a></td>
+    <td>
+      <div class="opener-text">Hi Kiren, I came across your profile and was impressed by your work at One Broker Group. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Kiren, I came across your profile and was impressed by your work at One Broker Group. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="reema b luxury real estate investment advisor | t hub value partner | tech semiconductor &amp; sustainability expert | usa, uk, india, global market entry dubai, united arab emirates">
+    <td class="row-num">91</td>
+    <td>
+      <div class="lead-name">Reema B</div>
+      <div class="lead-headline">Luxury Real Estate Investment Advisor | T Hub Value Partner | Tech Semiconductor &amp; Sustainability Expert | USA, UK, Indi</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/reemabains" target="_blank" class="linkedin-link">&#x1F517; reemabains</a></td>
+    <td>
+      <div class="opener-text">Hi Reema, I came across your profile and was impressed by your work at Patriot Real Estate. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Reema, I came across your profile and was impressed by your work at Patriot Real Estate. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="entrepreneurs" data-search="paul virgo supply chain &amp; logistics leader | energy, defence, pharma | chartered fellow (fcilt) | high-impact leadership | results-oriented professional thailand">
+    <td class="row-num">92</td>
+    <td>
+      <div class="lead-name">Paul Virgo</div>
+      <div class="lead-headline">Supply Chain &amp; Logistics Leader | Energy, Defence, Pharma | Chartered Fellow (FCILT) | High-Impact Leadership | Results-</div>
+      <div class="lead-location">Thailand</div>
+    </td>
+    <td><span class="segment-badge entrepreneurs">Entrepreneurs</span></td>
+    <td><a href="https://www.linkedin.com/in/paul-virgo-6a03a8262" target="_blank" class="linkedin-link">&#x1F517; paul-virgo-6a03a8262</a></td>
+    <td>
+      <div class="opener-text">Hi Paul, came across your profile and found your background at Petrofac really interesting. I work in Dubai&#x27;s luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Paul, came across your profile and found your background at Petrofac really interesting. I work in Dubai's luxury real estate space and am always looking to expand my network with accomplished professionals in the region. Would love to connect.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="brokers" data-search="jamie clayton 🇦🇪 uae off-plan property specialist | join my growing portfolio of investors 🤝📈 dubai, united arab emirates">
+    <td class="row-num">93</td>
+    <td>
+      <div class="lead-name">Jamie Clayton</div>
+      <div class="lead-headline">🇦🇪 UAE Off-Plan Property Specialist | Join my growing portfolio of Investors 🤝📈</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge brokers">Real Estate Brokers</span></td>
+    <td><a href="https://www.linkedin.com/in/jamie-clayton-dubai-real-estate" target="_blank" class="linkedin-link">&#x1F517; jamie-clayton-dubai-</a></td>
+    <td>
+      <div class="opener-text">Hi Jamie, I came across your profile and was impressed by your work at White &amp; Co Real Estate LLC. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Jamie, I came across your profile and was impressed by your work at White & Co Real Estate LLC. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="brokers" data-search="carmen delmonte licensed real estate broker | sales manager dubai, united arab emirates">
+    <td class="row-num">94</td>
+    <td>
+      <div class="lead-name">carmen delmonte</div>
+      <div class="lead-headline">Licensed Real Estate Broker | Sales Manager</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge brokers">Real Estate Brokers</span></td>
+    <td><a href="https://www.linkedin.com/in/carmen-delmonte-b1852498" target="_blank" class="linkedin-link">&#x1F517; carmen-delmonte-b185</a></td>
+    <td>
+      <div class="opener-text">Hi carmen, I came across your profile and was impressed by your work at City Global Real Estate Dubai UAE. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi carmen, I came across your profile and was impressed by your work at City Global Real Estate Dubai UAE. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="muhammad usman founder | productizing ai for businesses dubai, united arab emirates">
+    <td class="row-num">95</td>
+    <td>
+      <div class="lead-name">Muhammad Usman</div>
+      <div class="lead-headline">Founder | Productizing AI for Businesses</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/muhammad-usman08" target="_blank" class="linkedin-link">&#x1F517; muhammad-usman08</a></td>
+    <td>
+      <div class="opener-text">Hi Muhammad, really interesting to see what you&#x27;re building at Eris AI. I work in the luxury real estate space in Dubai and I&#x27;m always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Muhammad, really interesting to see what you're building at Eris AI. I work in the luxury real estate space in Dubai and I'm always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="investors" data-search="paolo cimino founder &amp; creative director: soul rock museum restaurant | blockstamp.ae | dubai dubai, united arab emirates">
+    <td class="row-num">96</td>
+    <td>
+      <div class="lead-name">Paolo Cimino</div>
+      <div class="lead-headline">Founder &amp; Creative Director: Soul Rock Museum Restaurant | BlockStamp.ae | Dubai</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge investors">Real Estate Investors</span></td>
+    <td><a href="https://www.linkedin.com/in/paolo-cimino-66b568150" target="_blank" class="linkedin-link">&#x1F517; paolo-cimino-66b5681</a></td>
+    <td>
+      <div class="opener-text">Hi Paolo, really interesting to see what you&#x27;re building at BlockStamp. I work in the luxury real estate space in Dubai and I&#x27;m always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Paolo, really interesting to see what you're building at BlockStamp. I work in the luxury real estate space in Dubai and I'm always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="aqeel y. founder &amp; ceo at star syndicate | influencer monetization strategist | creator partnerships | helping brands &amp; creators maximize digital revenue | legal consultant dubai, dubai, united arab emirates">
+    <td class="row-num">97</td>
+    <td>
+      <div class="lead-name">Aqeel Y.</div>
+      <div class="lead-headline">Founder &amp; CEO at Star syndicate | Influencer Monetization Strategist | Creator Partnerships | Helping Brands &amp; Creators </div>
+      <div class="lead-location">Dubai, Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/aqeel-yousaf1994" target="_blank" class="linkedin-link">&#x1F517; aqeel-yousaf1994</a></td>
+    <td>
+      <div class="opener-text">Hi Aqeel, really interesting to see what you&#x27;re building at Star Syndicate. I work in the luxury real estate space in Dubai and I&#x27;m always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Aqeel, really interesting to see what you're building at Star Syndicate. I work in the luxury real estate space in Dubai and I'm always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="brokers" data-search="salma chebbi property consultant dubai, united arab emirates">
+    <td class="row-num">98</td>
+    <td>
+      <div class="lead-name">Salma Chebbi</div>
+      <div class="lead-headline">Property Consultant</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge brokers">Real Estate Brokers</span></td>
+    <td><a href="https://www.linkedin.com/in/salma-chebbi-826742209" target="_blank" class="linkedin-link">&#x1F517; salma-chebbi-8267422</a></td>
+    <td>
+      <div class="opener-text">Hi Salma, I came across your profile and was impressed by your work at Real Estate Masters Dubai. As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Salma, I came across your profile and was impressed by your work at Real Estate Masters Dubai. As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="executives" data-search="hamid muhammad group managing director @ sk shipping lines llc | msc international business dubai, united arab emirates">
+    <td class="row-num">99</td>
+    <td>
+      <div class="lead-name">Hamid Muhammad</div>
+      <div class="lead-headline">Group Managing Director @ SK Shipping lines LLC | MSc International Business</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge executives">C-Suite Executives</span></td>
+    <td><a href="https://www.linkedin.com/in/hamid-muhammad-079931137" target="_blank" class="linkedin-link">&#x1F517; hamid-muhammad-07993</a></td>
+    <td>
+      <div class="opener-text">Hi Hamid, really interesting to see what you&#x27;re building at SK Shipping lines LLC. I work in the luxury real estate space in Dubai and I&#x27;m always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Hamid, really interesting to see what you're building at SK Shipping lines LLC. I work in the luxury real estate space in Dubai and I'm always keen to connect with fellow leaders who are shaping the business landscape here. Would love to have you in my network.`)">Copy message</button>
+    </td>
+  </tr>
+  <tr class="lead-row" data-segment="brokers" data-search="simon mackey residential broker specialising in apartments and villa properties in dubai, uae dubai, united arab emirates">
+    <td class="row-num">100</td>
+    <td>
+      <div class="lead-name">Simon Mackey</div>
+      <div class="lead-headline">Residential broker specialising in apartments and villa properties in Dubai, UAE</div>
+      <div class="lead-location">Dubai, United Arab Emirates</div>
+    </td>
+    <td><span class="segment-badge brokers">Real Estate Brokers</span></td>
+    <td><a href="https://www.linkedin.com/in/simon-mackey-82054560" target="_blank" class="linkedin-link">&#x1F517; simon-mackey-8205456</a></td>
+    <td>
+      <div class="opener-text">Hi Simon, I came across your profile and was impressed by your work at Mena Real Estate Solutions (Colliers). As someone also deeply rooted in Dubai&#x27;s real estate landscape, I&#x27;d love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.</div>
+      <button class="copy-btn" onclick="copyOpener(this, `Hi Simon, I came across your profile and was impressed by your work at Mena Real Estate Solutions (Colliers). As someone also deeply rooted in Dubai's real estate landscape, I'd love to connect and exchange perspectives on where the luxury market is heading. Always great to be in touch with people shaping the industry.`)">Copy message</button>
+    </td>
+  </tr>
+</tbody>
+</table>
+</div>
+
+<div class="footer">
+  Ellington Properties &middot; Design-led luxury real estate &middot; Dubai, UAE<br>
+  Data sourced via LinkedIn public profiles. For internal outreach use only.
+</div>
+
+<script>
+function filterLeads(segment) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  event.target.classList.add('active');
+  
+  document.querySelectorAll('.lead-row').forEach((row, i) => {
+    if (segment === 'all' || row.dataset.segment === segment) {
+      row.style.display = '';
+    } else {
+      row.style.display = 'none';
+    }
+  });
+  renumber();
+}
+
+function searchLeads(query) {
+  query = query.toLowerCase();
+  document.querySelectorAll('.lead-row').forEach(row => {
+    row.style.display = row.dataset.search.includes(query) ? '' : 'none';
+  });
+  renumber();
+}
+
+function renumber() {
+  let n = 0;
+  document.querySelectorAll('.lead-row').forEach(row => {
+    if (row.style.display !== 'none') {
+      n++;
+      row.querySelector('.row-num').textContent = n;
+    }
+  });
+}
+
+function copyOpener(btn, text) {
+  navigator.clipboard.writeText(text).then(() => {
+    btn.textContent = 'Copied!';
+    btn.classList.add('copied');
+    setTimeout(() => {
+      btn.textContent = 'Copy message';
+      btn.classList.remove('copied');
+    }, 2000);
+  });
+}
+</script>
+
+</body>
+</html>

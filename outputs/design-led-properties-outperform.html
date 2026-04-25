@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why Design-Led Properties Outperform — Ellington Properties</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #F5F0EB;
+    --warm-white: #FAF8F5;
+    --sand: #E8E0D6;
+    --stone: #C4B9AD;
+    --warm-gray: #8A7E74;
+    --deep-taupe: #5C534A;
+    --charcoal: #2E2A26;
+    --ocean-blue: #8BA4B0;
+    --ocean-deep: #6B8A98;
+    --soft-gold: #C4A97D;
+    --blush: #D4C4B8;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: var(--warm-white);
+    color: var(--charcoal);
+    line-height: 1.7;
+    font-weight: 300;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ─── Hero Section ─── */
+  .hero {
+    position: relative;
+    height: 100vh;
+    min-height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(180deg, #E8E2DB 0%, #D4CCC2 40%, #8BA4B0 100%);
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+
+  .hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.35;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 30%, rgba(255,255,255,0.3) 0%, transparent 70%);
+    z-index: 1;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 0 2rem;
+  }
+
+  .hero-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--charcoal);
+    margin-bottom: 3rem;
+    opacity: 0.8;
+  }
+
+  .hero-logo span {
+    display: block;
+    font-size: 0.7rem;
+    letter-spacing: 0.5em;
+    margin-top: 0.3rem;
+    font-weight: 400;
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+    font-weight: 300;
+    line-height: 1.15;
+    color: var(--charcoal);
+    margin-bottom: 1.5rem;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    font-weight: 400;
+  }
+
+  .hero-subtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 300;
+    color: var(--deep-taupe);
+    letter-spacing: 0.02em;
+    max-width: 500px;
+    margin: 0 auto 3rem;
+  }
+
+  .scroll-indicator {
+    position: absolute;
+    bottom: 3rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--warm-gray);
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .scroll-indicator::after {
+    content: '';
+    width: 1px;
+    height: 40px;
+    background: linear-gradient(to bottom, var(--warm-gray), transparent);
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(8px); }
+  }
+
+  /* ─── Section Layout ─── */
+  section {
+    padding: 6rem 2rem;
+  }
+
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--ocean-deep);
+    margin-bottom: 1.5rem;
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 300;
+    line-height: 1.2;
+    color: var(--charcoal);
+    margin-bottom: 2rem;
+  }
+
+  .section-title em {
+    font-style: italic;
+    font-weight: 400;
+  }
+
+  .body-text {
+    font-size: 0.95rem;
+    color: var(--deep-taupe);
+    max-width: 680px;
+    margin-bottom: 2rem;
+  }
+
+  /* ─── Stats Grid ─── */
+  .stats-section {
+    background: var(--cream);
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2.5rem;
+    margin-top: 3rem;
+  }
+
+  .stat-card {
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    background: var(--warm-white);
+    border-radius: 2px;
+    border: 1px solid rgba(196, 185, 173, 0.3);
+  }
+
+  .stat-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    font-weight: 300;
+    color: var(--ocean-deep);
+    line-height: 1;
+    margin-bottom: 0.75rem;
+  }
+
+  .stat-label {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: var(--warm-gray);
+    letter-spacing: 0.02em;
+    line-height: 1.5;
+  }
+
+  /* ─── Insight Cards ─── */
+  .insights-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+
+  .insight-card {
+    padding: 2.5rem;
+    background: var(--cream);
+    border-left: 2px solid var(--stone);
+    transition: border-color 0.3s ease;
+  }
+
+  .insight-card:hover {
+    border-left-color: var(--ocean-deep);
+  }
+
+  .insight-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: var(--charcoal);
+    margin-bottom: 1rem;
+  }
+
+  .insight-card p {
+    font-size: 0.88rem;
+    color: var(--deep-taupe);
+    line-height: 1.7;
+  }
+
+  .insight-card .highlight {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 300;
+    color: var(--ocean-deep);
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  /* ─── Video Section (Top of page) ─── */
+  .video-section {
+    background: var(--charcoal);
+    color: var(--cream);
+    text-align: center;
+    padding: 3rem 2rem 5rem;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .video-section .video-inner {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .video-section .section-label {
+    color: var(--stone);
+  }
+
+  .video-section .section-title {
+    color: var(--cream);
+  }
+
+  .video-section .body-text {
+    color: var(--stone);
+    margin: 0 auto 3rem;
+  }
+
+  .video-container {
+    max-width: 400px;
+    margin: 0 auto;
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.5);
+    cursor: pointer;
+  }
+
+  .video-container video {
+    width: 100%;
+    display: block;
+    aspect-ratio: 9/16;
+    object-fit: cover;
+    background: #1a1a1a;
+  }
+
+  /* ─── Custom Play Button ─── */
+  .play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.92);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  }
+
+  .play-btn:hover {
+    transform: translate(-50%, -50%) scale(1.1);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+    background: rgba(255, 255, 255, 1);
+  }
+
+  .play-btn svg {
+    width: 32px;
+    height: 32px;
+    margin-left: 4px;
+    fill: var(--charcoal);
+  }
+
+  .play-btn.hidden {
+    opacity: 0;
+    pointer-events: none;
+    transform: translate(-50%, -50%) scale(0.8);
+  }
+
+  .play-label {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, calc(-50% + 65px));
+    z-index: 10;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.7);
+    transition: opacity 0.3s ease;
+    white-space: nowrap;
+  }
+
+  .play-label.hidden {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .video-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 3rem 2rem 2rem;
+    background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);
+    text-align: left;
+    pointer-events: none;
+  }
+
+  .video-overlay .video-tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    font-weight: 300;
+    color: white;
+    line-height: 1.3;
+  }
+
+  .video-overlay .video-tagline em {
+    font-style: italic;
+    font-weight: 400;
+  }
+
+  .video-brand {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.6);
+    margin-top: 1rem;
+  }
+
+  /* ─── Dubai Market Section ─── */
+  .market-section {
+    background: linear-gradient(180deg, var(--warm-white) 0%, var(--cream) 100%);
+  }
+
+  .market-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1px;
+    background: var(--sand);
+    margin-top: 3rem;
+    border: 1px solid var(--sand);
+  }
+
+  .market-cell {
+    background: var(--warm-white);
+    padding: 2rem;
+    text-align: center;
+  }
+
+  .market-cell .value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: var(--charcoal);
+    margin-bottom: 0.3rem;
+  }
+
+  .market-cell .label {
+    font-size: 0.75rem;
+    color: var(--warm-gray);
+    letter-spacing: 0.03em;
+  }
+
+  /* ─── Takeaway / Quote ─── */
+  .takeaway-section {
+    background: var(--ocean-blue);
+    text-align: center;
+    padding: 8rem 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .takeaway-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 50%, rgba(255,255,255,0.1) 0%, transparent 70%);
+  }
+
+  .takeaway-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 300;
+    line-height: 1.3;
+    color: white;
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    position: relative;
+  }
+
+  .takeaway-quote em {
+    font-style: italic;
+    font-weight: 400;
+  }
+
+  .takeaway-source {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.6);
+  }
+
+  /* ─── Sources Footer ─── */
+  .sources-section {
+    background: var(--cream);
+    padding: 4rem 2rem;
+  }
+
+  .sources-section h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--charcoal);
+    margin-bottom: 1.5rem;
+  }
+
+  .sources-list {
+    list-style: none;
+    display: grid;
+    gap: 0.6rem;
+  }
+
+  .sources-list li {
+    font-size: 0.78rem;
+    color: var(--warm-gray);
+  }
+
+  .sources-list a {
+    color: var(--ocean-deep);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s;
+  }
+
+  .sources-list a:hover {
+    border-bottom-color: var(--ocean-deep);
+  }
+
+  /* ─── Footer ─── */
+  footer {
+    background: var(--charcoal);
+    padding: 3rem 2rem;
+    text-align: center;
+  }
+
+  .footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--cream);
+    margin-bottom: 0.3rem;
+  }
+
+  .footer-logo span {
+    display: block;
+    font-size: 0.65rem;
+    letter-spacing: 0.5em;
+    font-weight: 300;
+    color: var(--stone);
+    margin-top: 0.3rem;
+  }
+
+  .footer-tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.9rem;
+    font-style: italic;
+    color: var(--stone);
+    margin-top: 1.5rem;
+  }
+
+  /* ─── Responsive ─── */
+  @media (max-width: 768px) {
+    .insights-grid {
+      grid-template-columns: 1fr;
+    }
+    .market-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    .stats-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    section {
+      padding: 4rem 1.5rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .market-grid {
+      grid-template-columns: 1fr;
+    }
+    .stats-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* ─── Animations ─── */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<!-- ─── Video Section (First Thing) ─── -->
+<section class="video-section">
+  <div class="video-inner">
+    <p class="section-label">Instagram Reel</p>
+    <h2 class="section-title">Where craftsmanship <em>speaks</em></h2>
+    <p class="body-text">
+      A visual exploration of what design-led living looks and feels like — the interplay of light, space, and material that transforms a property from an asset into an experience.
+    </p>
+    <div class="video-container" id="video-wrapper">
+      <video id="reel-video" playsinline poster="hero-image.jpeg" loop preload="auto">
+        <source src="design-led-reel.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <button class="play-btn" id="play-btn" aria-label="Play video">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 5v14l11-7z"/>
+        </svg>
+      </button>
+      <span class="play-label" id="play-label">Play Reel</span>
+      <div class="video-overlay">
+        <div class="video-tagline">Design is not decoration.<br><em>It's value, compounding.</em></div>
+        <div class="video-brand">Ellington Properties</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Hero ─── -->
+<section class="hero">
+  <div class="hero-bg">
+    <img src="hero-image.jpeg" alt="Design-led luxury interior">
+  </div>
+  <div class="hero-content">
+    <div class="hero-logo">
+      Ellington
+      <span>Properties</span>
+    </div>
+    <h1>Why Design-Led Properties <em>Outperform</em></h1>
+    <p class="hero-subtitle">The data behind craftsmanship, architecture, and long-term value in luxury real estate</p>
+  </div>
+  <div class="scroll-indicator">Scroll</div>
+</section>
+
+<!-- ─── The Premise ─── -->
+<section>
+  <div class="container fade-in">
+    <p class="section-label">The Premise</p>
+    <h2 class="section-title">Not all luxury is <em>created equal</em></h2>
+    <p class="body-text">
+      In a market flooded with new developments, a quiet truth is emerging from the data: properties defined by intentional design — thoughtful architecture, material craftsmanship, and spatial intelligence — consistently outperform their generic counterparts. Not by small margins, but by transformative ones.
+    </p>
+    <p class="body-text">
+      This isn't opinion. It's what the numbers reveal when you study resale performance, rental premiums, time-on-market, and long-term appreciation across global luxury markets — and especially in Dubai, where the intersection of design and investment has never been more pronounced.
+    </p>
+  </div>
+</section>
+
+<!-- ─── Key Statistics ─── -->
+<section class="stats-section">
+  <div class="container fade-in">
+    <p class="section-label">The Evidence</p>
+    <h2 class="section-title">Design as a <em>financial instrument</em></h2>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-number">30%</div>
+        <div class="stat-label">Higher valuations for properties with exceptional design</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">40%</div>
+        <div class="stat-label">Price premium from curated material provenance and craftsmanship</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">25%</div>
+        <div class="stat-label">Faster sales for properties with strong design narratives</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">160%</div>
+        <div class="stat-label">How much branded residences outpaced the luxury market over a decade</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Deep Insights ─── -->
+<section>
+  <div class="container fade-in">
+    <p class="section-label">The Research</p>
+    <h2 class="section-title">What the data <em>actually tells us</em></h2>
+    <div class="insights-grid">
+      <div class="insight-card">
+        <span class="highlight">200.7%</span>
+        <h3>Architect-designed appreciation</h3>
+        <p>An Australian longitudinal study found architect-designed homes appreciated 200.7% over the study period, versus just 172.6% for non-architect-designed properties — a 28-point gap that compounds dramatically over time.</p>
+      </div>
+      <div class="insight-card">
+        <span class="highlight">27%</span>
+        <h3>The MIT design premium</h3>
+        <p>Research from MIT found that homes with thoughtful architectural features — appealing views, unique spatial elements, considered proportions — experienced up to a 27% increase in value, versus just 13% for conventional designs.</p>
+      </div>
+      <div class="insight-card">
+        <span class="highlight">10–15%</span>
+        <h3>The light premium</h3>
+        <p>Floor plans that optimize natural light command 10–15% premiums in competitive urban markets. Buildings with thoughtfully organized spatial sequences uplift surrounding property values by 12–15%.</p>
+      </div>
+      <div class="insight-card">
+        <span class="highlight">25–30%</span>
+        <h3>Integrated hospitality</h3>
+        <p>Properties with architecturally integrated hospitality elements — lobby design, concierge spaces, amenity curation — achieve 25–30% premiums and demonstrate measurably stronger resale performance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Dubai Market Context ─── -->
+<section class="market-section">
+  <div class="container fade-in">
+    <p class="section-label">Dubai Market — 2025/2026</p>
+    <h2 class="section-title">Where design meets <em>momentum</em></h2>
+    <p class="body-text">
+      Dubai's real estate market recorded AED 539.9 billion in transactions in 2025 — a 24.67% surge year-on-year. February 2026 alone saw 16,959 transactions worth AED 60.6 billion. Within this booming market, design-forward properties in premium communities command disproportionate returns.
+    </p>
+    <div class="market-grid">
+      <div class="market-cell">
+        <div class="value">AED 539.9B</div>
+        <div class="label">Total transaction value, 2025</div>
+      </div>
+      <div class="market-cell">
+        <div class="value">7–10%</div>
+        <div class="label">Annual rental yields</div>
+      </div>
+      <div class="market-cell">
+        <div class="value">58%</div>
+        <div class="label">Transactions by international buyers</div>
+      </div>
+      <div class="market-cell">
+        <div class="value">15–25%</div>
+        <div class="label">Off-plan appreciation during construction</div>
+      </div>
+      <div class="market-cell">
+        <div class="value">34 days</div>
+        <div class="label">Average time on market</div>
+      </div>
+      <div class="market-cell">
+        <div class="value">96%</div>
+        <div class="label">Ellington's occupancy rate on delivered projects</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── Takeaway Quote ─── -->
+<section class="takeaway-section">
+  <div class="container fade-in">
+    <p class="takeaway-quote">
+      The market rewards what <em>endures</em>.<br>
+      Craftsmanship over shortcuts.<br>
+      Quality over quantity.
+    </p>
+    <p class="takeaway-source">Ellington Properties — Design-Led Since 2014</p>
+  </div>
+</section>
+
+<!-- ─── Sources ─── -->
+<section class="sources-section">
+  <div class="container">
+    <h3>Sources &amp; Further Reading</h3>
+    <ul class="sources-list">
+      <li><a href="https://theluxuryplaybook.com/how-design-drives-value-in-luxury-real-estate/" target="_blank">How Design Drives Value in Luxury Real Estate — The Luxury Playbook</a></li>
+      <li><a href="https://theluxuryplaybook.com/dubai-real-estate-market/" target="_blank">Dubai Real Estate Market Overview &amp; Forecast 2025–2026 — The Luxury Playbook</a></li>
+      <li><a href="https://thebrandhopper.com/2026/02/05/why-design-driven-homes-are-outperforming-the-luxury-real-estate-market/" target="_blank">Why Design-Driven Homes Are Outperforming — The Brand Hopper</a></li>
+      <li><a href="https://economymiddleeast.com/news/dubai-real-estate-sales-surge-18-14-percent-16-5-billion-february-2026/" target="_blank">Dubai Real Estate Sales Surge 18.14% — Economy Middle East</a></li>
+      <li><a href="https://dspace.mit.edu/bitstream/handle/1721.1/33195/66140875-MIT.pdf" target="_blank">Assessing the Effect of Architectural Design on Real Estate Values — MIT</a></li>
+      <li><a href="https://dsarchitecture.com.au/blog/do-architect-designed-homes-hold-their-value/" target="_blank">Do Architect-Designed Homes Hold Their Value? — DS Architecture</a></li>
+      <li><a href="https://www.engelvoelkers.com/ae/en/resources/dubai-housing-market" target="_blank">Dubai Housing Market Trends 2026 — Engel &amp; V&ouml;lkers</a></li>
+      <li><a href="https://www.imandevelopers.com/iman-blogs/dubai-off-plan-property-2026" target="_blank">Dubai Off-Plan Property 2026: ROI Insights — Iman Developers</a></li>
+      <li><a href="https://www.researchgate.net/publication/346161428_The_Value_of_Design_in_Real_Estate_Asset_Pricing" target="_blank">The Value of Design in Real Estate Asset Pricing — ResearchGate</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ─── Footer ─── -->
+<footer>
+  <div class="footer-logo">
+    Ellington
+    <span>Properties</span>
+  </div>
+  <p class="footer-tagline">Where design shapes <em>your world</em></p>
+</footer>
+
+<script>
+  // Intersection Observer for fade-in animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // Custom play button
+  const video = document.getElementById('reel-video');
+  const playBtn = document.getElementById('play-btn');
+  const playLabel = document.getElementById('play-label');
+  const wrapper = document.getElementById('video-wrapper');
+
+  function showPlayBtn() {
+    playBtn.classList.remove('hidden');
+    playLabel.classList.remove('hidden');
+  }
+
+  function hidePlayBtn() {
+    playBtn.classList.add('hidden');
+    playLabel.classList.add('hidden');
+  }
+
+  playBtn.addEventListener('click', function(e) {
+    e.stopPropagation();
+    video.play();
+  });
+
+  wrapper.addEventListener('click', function() {
+    if (video.paused) {
+      video.play();
+    } else {
+      video.pause();
+    }
+  });
+
+  video.addEventListener('play', hidePlayBtn);
+  video.addEventListener('pause', showPlayBtn);
+  video.addEventListener('ended', showPlayBtn);
+</script>
+
+</body>
+</html>

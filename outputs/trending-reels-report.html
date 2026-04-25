@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trending Reels Research &amp; New Scripts — Ellington Properties</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #F5F0EB;
+    --warm-white: #FAF8F5;
+    --sand: #D4C5B2;
+    --deep-taupe: #6B5E50;
+    --charcoal: #2C2825;
+    --ocean-blue: #8BA4AB;
+    --soft-blue: #B8CDD2;
+    --muted-gold: #C4A97D;
+    --light-border: #E8E0D8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: var(--warm-white);
+    color: var(--charcoal);
+    line-height: 1.6;
+    font-weight: 300;
+  }
+
+  /* ── Header ── */
+  .hero {
+    background: linear-gradient(135deg, var(--charcoal) 0%, #3D3530 50%, var(--deep-taupe) 100%);
+    color: var(--cream);
+    padding: 80px 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: radial-gradient(ellipse at 30% 20%, rgba(196,169,125,0.15) 0%, transparent 60%);
+  }
+  .hero-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 14px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--muted-gold);
+    margin-bottom: 24px;
+    position: relative;
+  }
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-weight: 300;
+    line-height: 1.2;
+    margin-bottom: 16px;
+    position: relative;
+  }
+  .hero h1 em {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--muted-gold);
+  }
+  .hero-subtitle {
+    font-size: 15px;
+    color: var(--sand);
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    position: relative;
+  }
+
+  /* ── Section Layout ── */
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+
+  section {
+    padding: 60px 0;
+  }
+
+  .section-label {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--ocean-blue);
+    margin-bottom: 12px;
+  }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 300;
+    color: var(--charcoal);
+    margin-bottom: 8px;
+  }
+  .section-title em {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--deep-taupe);
+  }
+  .section-desc {
+    font-size: 14px;
+    color: var(--deep-taupe);
+    max-width: 600px;
+    margin-bottom: 40px;
+  }
+
+  .divider {
+    width: 60px;
+    height: 1px;
+    background: var(--sand);
+    margin: 0 auto 40px;
+  }
+
+  /* ── Stats Bar ── */
+  .stats-bar {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    padding: 40px 0;
+    border-top: 1px solid var(--light-border);
+    border-bottom: 1px solid var(--light-border);
+    margin: 0 40px 0;
+  }
+  .stat-item {
+    text-align: center;
+  }
+  .stat-value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 300;
+    color: var(--charcoal);
+  }
+  .stat-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--deep-taupe);
+    margin-top: 4px;
+  }
+
+  /* ── Reel Cards ── */
+  .reel-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .reel-card {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 0;
+    background: white;
+    border: 1px solid var(--light-border);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+  }
+  .reel-card:hover {
+    box-shadow: 0 8px 32px rgba(44,40,37,0.1);
+  }
+
+  .reel-thumbnail {
+    position: relative;
+    aspect-ratio: 9 / 16;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px 0 0 8px;
+    overflow: hidden;
+  }
+  .reel-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .reel-thumbnail::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 40%;
+    background: linear-gradient(to top, rgba(0,0,0,0.5) 0%, transparent 100%);
+    pointer-events: none;
+  }
+  .reel-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 48px;
+    height: 48px;
+    background: rgba(255,255,255,0.9);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .reel-play::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 8px 0 8px 14px;
+    border-color: transparent transparent transparent var(--charcoal);
+    margin-left: 3px;
+  }
+  .reel-rank {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: 32px;
+    height: 32px;
+    background: rgba(44,40,37,0.85);
+    color: var(--cream);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px;
+    font-weight: 500;
+    z-index: 2;
+  }
+  .reel-ig-badge {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    z-index: 2;
+  }
+  .reel-ig-badge svg {
+    width: 18px;
+    height: 18px;
+    filter: drop-shadow(0 1px 2px rgba(0,0,0,0.3));
+  }
+  .reel-ig-badge span {
+    font-size: 11px;
+    font-weight: 500;
+    color: white;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.4);
+    letter-spacing: 0.3px;
+  }
+
+  .reel-content {
+    padding: 28px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .reel-meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .reel-user {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--charcoal);
+  }
+  .reel-date {
+    font-size: 12px;
+    color: var(--deep-taupe);
+  }
+
+  .reel-metrics {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 16px;
+  }
+  .metric {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--deep-taupe);
+  }
+  .metric-icon {
+    font-size: 14px;
+    opacity: 0.7;
+  }
+  .metric strong {
+    font-weight: 500;
+    color: var(--charcoal);
+  }
+
+  .reel-caption {
+    font-size: 13px;
+    color: var(--deep-taupe);
+    line-height: 1.7;
+    margin-bottom: 12px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .reel-hashtags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .hashtag {
+    font-size: 11px;
+    padding: 4px 10px;
+    background: var(--cream);
+    color: var(--deep-taupe);
+    border-radius: 2px;
+    letter-spacing: 0.3px;
+  }
+
+  .reel-link {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--ocean-blue);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s;
+  }
+  .reel-link:hover {
+    border-bottom-color: var(--ocean-blue);
+  }
+
+  /* ── Trends ── */
+  .trends-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 32px;
+  }
+  .trend-card {
+    background: white;
+    border: 1px solid var(--light-border);
+    padding: 32px;
+    border-radius: 4px;
+  }
+  .trend-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    color: var(--sand);
+    margin-bottom: 12px;
+  }
+  .trend-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--charcoal);
+    margin-bottom: 8px;
+  }
+  .trend-desc {
+    font-size: 13px;
+    color: var(--deep-taupe);
+    line-height: 1.7;
+  }
+
+  /* ── Script Cards ── */
+  .script-card {
+    background: white;
+    border: 1px solid var(--light-border);
+    border-radius: 4px;
+    margin-bottom: 32px;
+    overflow: hidden;
+  }
+  .script-header {
+    background: linear-gradient(135deg, var(--charcoal) 0%, #3D3530 100%);
+    padding: 32px 40px;
+    color: var(--cream);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .script-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--muted-gold);
+    margin-bottom: 4px;
+  }
+  .script-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    font-weight: 300;
+  }
+  .script-title em {
+    font-style: italic;
+    color: var(--muted-gold);
+  }
+  .script-badges {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border: 1px solid rgba(196,169,125,0.4);
+    border-radius: 2px;
+    color: var(--sand);
+  }
+
+  .script-body {
+    padding: 40px;
+  }
+  .script-section {
+    margin-bottom: 28px;
+  }
+  .script-section:last-child {
+    margin-bottom: 0;
+  }
+  .script-section-label {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--ocean-blue);
+    margin-bottom: 8px;
+  }
+  .script-section p, .script-section li {
+    font-size: 14px;
+    color: var(--deep-taupe);
+    line-height: 1.8;
+  }
+  .script-section ul {
+    list-style: none;
+    padding: 0;
+  }
+  .script-section ul li {
+    padding-left: 16px;
+    position: relative;
+    margin-bottom: 4px;
+  }
+  .script-section ul li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--sand);
+  }
+
+  .script-dialogue {
+    background: var(--cream);
+    padding: 24px 28px;
+    border-left: 3px solid var(--sand);
+    border-radius: 0 4px 4px 0;
+    margin-top: 8px;
+  }
+  .script-dialogue p {
+    font-size: 14px;
+    line-height: 2;
+    color: var(--charcoal);
+  }
+  .script-dialogue .timestamp {
+    font-size: 11px;
+    color: var(--ocean-blue);
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    margin-right: 8px;
+  }
+  .script-dialogue .direction {
+    font-style: italic;
+    color: var(--deep-taupe);
+    font-size: 13px;
+  }
+
+  .inspired-by {
+    font-size: 12px;
+    color: var(--deep-taupe);
+    border-top: 1px solid var(--light-border);
+    padding-top: 20px;
+    margin-top: 28px;
+  }
+  .inspired-by a {
+    color: var(--ocean-blue);
+    text-decoration: none;
+  }
+  .inspired-by a:hover {
+    text-decoration: underline;
+  }
+
+  /* ── Footer ── */
+  .footer {
+    background: var(--charcoal);
+    color: var(--sand);
+    text-align: center;
+    padding: 40px;
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+  .footer-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--cream);
+    margin-bottom: 8px;
+  }
+
+  @media (max-width: 768px) {
+    .hero { padding: 48px 24px; }
+    .hero h1 { font-size: 32px; }
+    .container { padding: 0 20px; }
+    .reel-card { grid-template-columns: 160px 1fr; }
+    .reel-thumbnail { border-radius: 8px 0 0 8px; }
+    .reel-content { padding: 16px; }
+    .trends-grid { grid-template-columns: 1fr; }
+    .stats-bar { flex-wrap: wrap; gap: 24px; margin: 0 20px; }
+    .script-header { flex-direction: column; align-items: flex-start; gap: 16px; }
+    .script-body { padding: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ════════════════════════ HERO ════════════════════════ -->
+<header class="hero">
+  <div class="hero-brand">Ellington Properties — Marketing Intelligence</div>
+  <h1>Trending Reels <em>Research</em></h1>
+  <p class="hero-subtitle">10 viral real estate videos from the last 30 days &middot; 100K+ views each &middot; New scripts for our brand</p>
+</header>
+
+<!-- ════════════════════════ STATS ════════════════════════ -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <div class="stat-value">10</div>
+    <div class="stat-label">Trending Reels</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-value">6.9M+</div>
+    <div class="stat-label">Combined Views</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-value">52K+</div>
+    <div class="stat-label">Combined Likes</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-value">5</div>
+    <div class="stat-label">New Scripts</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-value">Feb–Mar</div>
+    <div class="stat-label">2026 Period</div>
+  </div>
+</div>
+
+<!-- ════════════════════════ TRENDING REELS ════════════════════════ -->
+<section>
+  <div class="container">
+    <div class="section-label">Part One</div>
+    <h2 class="section-title">Top 10 <em>Viral Reels</em></h2>
+    <p class="section-desc">Real estate videos that captured attention in the last 30 days — sorted by view count, each with 100K+ plays.</p>
+
+    <div class="reel-grid">
+
+      <!-- Reel 1 -->
+      <div class="reel-card">
+        <div class="reel-thumbnail">
+          <img src="thumbnails/reel-1.jpg" alt="Reel 1 thumbnail">
+          <div class="reel-rank">1</div>
+          <div class="reel-play"></div>
+          <div class="reel-ig-badge"><svg viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg><span>Reels</span></div>
+        </div>
+        <div class="reel-content">
+          <div class="reel-meta">
+            <span class="reel-user">@dianagarcialifestyle</span>
+            <span class="reel-date">Feb 4, 2026</span>
+          </div>
+          <div class="reel-metrics">
+            <div class="metric"><span class="metric-icon">&#9654;</span> <strong>3.04M</strong> views</div>
+            <div class="metric"><span class="metric-icon">&#9825;</span> <strong>2,834</strong> likes</div>
+            <div class="metric"><span class="metric-icon">&#128172;</span> <strong>76</strong> comments</div>
+          </div>
+          <p class="reel-caption">Sought-after waterfront community + priced to move. 1300 Lugo Ave in Gables by the Sea. $5,995,000. Schedule your showing.</p>
+          <div class="reel-hashtags">
+            <span class="hashtag">#LuxuryLiving</span>
+            <span class="hashtag">#MiamiRealEstate</span>
+            <span class="hashtag">#LuxuryCondos</span>
+          </div>
+          <a href="https://www.instagram.com/p/DUV5eySkaOl/" target="_blank" class="reel-link">View Reel &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Reel 2 -->
+      <div class="reel-card">
+        <div class="reel-thumbnail">
+          <img src="thumbnails/reel-2.jpg" alt="Reel 2 thumbnail">
+          <div class="reel-rank">2</div>
+          <div class="reel-play"></div>
+          <div class="reel-ig-badge"><svg viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg><span>Reels</span></div>
+        </div>
+        <div class="reel-content">
+          <div class="reel-meta">
+            <span class="reel-user">@dxb_maverick</span>
+            <span class="reel-date">Feb 20, 2026</span>
+          </div>
+          <div class="reel-metrics">
+            <div class="metric"><span class="metric-icon">&#9654;</span> <strong>2.00M</strong> views</div>
+            <div class="metric"><span class="metric-icon">&#9825;</span> <strong>6,249</strong> likes</div>
+            <div class="metric"><span class="metric-icon">&#128172;</span> <strong>74</strong> comments</div>
+          </div>
+          <p class="reel-caption">What if your luxury car won't take you home... but a yacht, boat or a helicopter will... Dubai lifestyle at its peak — island living, waterfront mansions, ultimate luxury.</p>
+          <div class="reel-hashtags">
+            <span class="hashtag">#DubaiRealEstate</span>
+            <span class="hashtag">#Mansion</span>
+            <span class="hashtag">#Island</span>
+            <span class="hashtag">#Millionaire</span>
+          </div>
+          <a href="https://www.instagram.com/p/DU-uZl5E85d/" target="_blank" class="reel-link">View Reel &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Reel 3 -->
+      <div class="reel-card">
+        <div class="reel-thumbnail">
+          <img src="thumbnails/reel-3.jpg" alt="Reel 3 thumbnail">
+          <div class="reel-rank">3</div>
+          <div class="reel-play"></div>
+          <div class="reel-ig-badge"><svg viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg><span>Reels</span></div>
+        </div>
+        <div class="reel-content">
+          <div class="reel-meta">
+            <span class="reel-user">@ahlan.dubai</span>
+            <span class="reel-date">Feb 9, 2026</span>
+          </div>
+          <div class="reel-metrics">
+            <div class="metric"><span class="metric-icon">&#9654;</span> <strong>571K</strong> views</div>
+            <div class="metric"><span class="metric-icon">&#9825;</span> <strong>14,294</strong> likes</div>
+            <div class="metric"><span class="metric-icon">&#128172;</span> <strong>96</strong> comments</div>
+          </div>
+          <p class="reel-caption">"The real question is not how we reach 1 trillion transaction, it is how sustainable and diversified this 1 trillion will be." Dr. Salwa Arfaoui on Dubai's real estate milestone.</p>
+          <div class="reel-hashtags">
+            <span class="hashtag">#DubaiRealEstate</span>
+            <span class="hashtag">#RealEstatePodcast</span>
+            <span class="hashtag">#RealTalks</span>
+          </div>
+          <a href="https://www.instagram.com/p/DUi8DQ8jbAp/" target="_blank" class="reel-link">View Reel &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Reel 4 -->
+      <div class="reel-card">
+        <div class="reel-thumbnail">
+          <img src="thumbnails/reel-4.jpg" alt="Reel 4 thumbnail">
+          <div class="reel-rank">4</div>
+          <div class="reel-play"></div>
+          <div class="reel-ig-badge"><svg viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg><span>Reels</span></div>
+        </div>
+        <div class="reel-content">
+          <div class="reel-meta">
+            <span class="reel-user">@nyla_usha</span>
+            <span class="reel-date">Mar 5, 2026</span>
+          </div>
+          <div class="reel-metrics">
+            <div class="metric"><span class="metric-icon">&#9654;</span> <strong>311K</strong> views</div>
+            <div class="metric"><span class="metric-icon">&#9825;</span> <strong>8,096</strong> likes</div>
+            <div class="metric"><span class="metric-icon">&#128172;</span> <strong>76</strong> comments</div>
+          </div>
+          <p class="reel-caption">Ramadan nights in Dubai carry a special kind of energy. Warm lights. Meaningful conversations. A calm Suhoor atmosphere where people pause, reflect, and look ahead. Azizi Developments at the Meydan Hotel.</p>
+          <div class="reel-hashtags">
+            <span class="hashtag">#RamadanNights</span>
+            <span class="hashtag">#DubaiRealEstate</span>
+            <span class="hashtag">#SuhoorSalesEvent</span>
+          </div>
+          <a href="https://www.instagram.com/p/DVfWj2vDDqk/" target="_blank" class="reel-link">View Reel &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Reel 5 -->
+      <div class="reel-card">
+        <div class="reel-thumbnail">
+          <img src="thumbnails/reel-5.jpg" alt="Reel 5 thumbnail">
+          <div class="reel-rank">5</div>
+          <div class="reel-play"></div>
+          <div class="reel-ig-badge"><svg viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg><span>Reels</span></div>
+        </div>
+        <div class="reel-content">
+          <div class="reel-meta">
+            <span class="reel-user">@ciotdetroit</span>
+            <span class="reel-date">Feb 13, 2026</span>
+          </div>
+          <div class="reel-metrics">
+            <div class="metric"><span class="metric-icon">&#9654;</span> <strong>285K</strong> views</div>
+            <div class="metric"><span class="metric-icon">&#9825;</span> <strong>3,507</strong> likes</div>
+            <div class="metric"><span class="metric-icon">&#128172;</span> <strong>218</strong> comments</div>
+          </div>
+          <p class="reel-caption">Coffee spills happen. Stains don't. 4D Fior di Viola, beauty without the maintenance. A short, punchy product showcase focused on design quality and effortless living.</p>
+          <div class="reel-hashtags">
+            <span class="hashtag">#LuxuryDesign</span>
+            <span class="hashtag">#InteriorDesign</span>
+          </div>
+          <a href="https://www.instagram.com/p/DUtDEtnDJEo/" target="_blank" class="reel-link">View Reel &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Reel 6 -->
+      <div class="reel-card">
+        <div class="reel-thumbnail">
+          <img src="thumbnails/reel-6.jpg" alt="Reel 6 thumbnail">
+          <div class="reel-rank">6</div>
+          <div class="reel-play"></div>
+          <div class="reel-ig-badge"><svg viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg><span>Reels</span></div>
+        </div>
+        <div class="reel-content">
+          <div class="reel-meta">
+            <span class="reel-user">@hamzabajwa.official</span>
+            <span class="reel-date">Feb 21, 2026</span>
+          </div>
+          <div class="reel-metrics">
+            <div class="metric"><span class="metric-icon">&#9654;</span> <strong>187K</strong> views</div>
+            <div class="metric"><span class="metric-icon">&#9825;</span> <strong>8,562</strong> likes</div>
+            <div class="metric"><span class="metric-icon">&#128172;</span> <strong>50</strong> comments</div>
+          </div>
+          <p class="reel-caption">Visionary Developer — Transforming Real Estate. Grand launch event format, high-energy developer showcase, turning visions into premium living and smart investments.</p>
+          <div class="reel-hashtags">
+            <span class="hashtag">#LuxuryLiving</span>
+            <span class="hashtag">#SmartInvestment</span>
+            <span class="hashtag">#NewProjectLaunch</span>
+          </div>
+          <a href="https://www.instagram.com/p/DVCdiA4je4P/" target="_blank" class="reel-link">View Reel &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Reel 7 -->
+      <div class="reel-card">
+        <div class="reel-thumbnail">
+          <img src="thumbnails/reel-7.jpg" alt="Reel 7 thumbnail">
+          <div class="reel-rank">7</div>
+          <div class="reel-play"></div>
+          <div class="reel-ig-badge"><svg viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg><span>Reels</span></div>
+        </div>
+        <div class="reel-content">
+          <div class="reel-meta">
+            <span class="reel-user">@daiviyadwar</span>
+            <span class="reel-date">Mar 9, 2026</span>
+          </div>
+          <div class="reel-metrics">
+            <div class="metric"><span class="metric-icon">&#9654;</span> <strong>176K</strong> views</div>
+            <div class="metric"><span class="metric-icon">&#9825;</span> <strong>2,471</strong> likes</div>
+            <div class="metric"><span class="metric-icon">&#128172;</span> <strong>25</strong> comments</div>
+          </div>
+          <p class="reel-caption">Jasprit Bumrah's peaceful Ahmedabad home. Modern duplex, minimalist interiors, Italian marble, wooden accents, floor-to-ceiling windows. Celebrity home tour format — aspirational storytelling.</p>
+          <div class="reel-hashtags">
+            <span class="hashtag">#LuxuryDuplex</span>
+            <span class="hashtag">#LuxuryLiving</span>
+            <span class="hashtag">#CelebrityHomes</span>
+          </div>
+          <a href="https://www.instagram.com/p/DVq06cygR29/" target="_blank" class="reel-link">View Reel &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Reel 8 -->
+      <div class="reel-card">
+        <div class="reel-thumbnail">
+          <img src="thumbnails/reel-8.jpg" alt="Reel 8 thumbnail">
+          <div class="reel-rank">8</div>
+          <div class="reel-play"></div>
+          <div class="reel-ig-badge"><svg viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg><span>Reels</span></div>
+        </div>
+        <div class="reel-content">
+          <div class="reel-meta">
+            <span class="reel-user">@sheeraz</span>
+            <span class="reel-date">Feb 11, 2026</span>
+          </div>
+          <div class="reel-metrics">
+            <div class="metric"><span class="metric-icon">&#9654;</span> <strong>164K</strong> views</div>
+            <div class="metric"><span class="metric-icon">&#128172;</span> <strong>7</strong> comments</div>
+          </div>
+          <p class="reel-caption">Forget Selling Sunset. This is Selling Dubai. For the first time in history, a US &amp; UAE based news agency is connecting qualified American buyers with the best real estate in Dubai. AI host format — bold, cinematic, attention-grabbing.</p>
+          <div class="reel-hashtags">
+            <span class="hashtag">#DubaiRealEstate</span>
+            <span class="hashtag">#SellingDubai</span>
+            <span class="hashtag">#HollywoodAI</span>
+          </div>
+          <a href="https://www.instagram.com/p/DUnxn5MjbFk/" target="_blank" class="reel-link">View Reel &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Reel 9 -->
+      <div class="reel-card">
+        <div class="reel-thumbnail">
+          <img src="thumbnails/reel-9.jpg" alt="Reel 9 thumbnail">
+          <div class="reel-rank">9</div>
+          <div class="reel-play"></div>
+          <div class="reel-ig-badge"><svg viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg><span>Reels</span></div>
+        </div>
+        <div class="reel-content">
+          <div class="reel-meta">
+            <span class="reel-user">@adil325069</span>
+            <span class="reel-date">Feb 11, 2026</span>
+          </div>
+          <div class="reel-metrics">
+            <div class="metric"><span class="metric-icon">&#9654;</span> <strong>129K</strong> views</div>
+            <div class="metric"><span class="metric-icon">&#9825;</span> <strong>4,529</strong> likes</div>
+            <div class="metric"><span class="metric-icon">&#128172;</span> <strong>8</strong> comments</div>
+          </div>
+          <p class="reel-caption">Yalla Habibi come to Dubai. Pure Dubai lifestyle showcase — skyline, luxury, aspiration. Short, visually-driven, no narration. Lets the visuals do the talking.</p>
+          <div class="reel-hashtags">
+            <span class="hashtag">#DubaiLifestyle</span>
+            <span class="hashtag">#DubaiRealEstate</span>
+          </div>
+          <a href="https://www.instagram.com/p/DUolp6Mkwyj/" target="_blank" class="reel-link">View Reel &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Reel 10 -->
+      <div class="reel-card">
+        <div class="reel-thumbnail">
+          <img src="thumbnails/reel-10.jpg" alt="Reel 10 thumbnail">
+          <div class="reel-rank">10</div>
+          <div class="reel-play"></div>
+          <div class="reel-ig-badge"><svg viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg><span>Reels</span></div>
+        </div>
+        <div class="reel-content">
+          <div class="reel-meta">
+            <span class="reel-user">@lorilee.santos</span>
+            <span class="reel-date">Mar 4, 2026</span>
+          </div>
+          <div class="reel-metrics">
+            <div class="metric"><span class="metric-icon">&#9654;</span> <strong>125K</strong> views</div>
+            <div class="metric"><span class="metric-icon">&#9825;</span> <strong>1,358</strong> likes</div>
+            <div class="metric"><span class="metric-icon">&#128172;</span> <strong>12</strong> comments</div>
+          </div>
+          <p class="reel-caption">You should never drop 20% down when buying a house. Educational finance tips — myth-busting format. Conversational, direct-to-camera, actionable advice that builds trust and saves followers money.</p>
+          <div class="reel-hashtags">
+            <span class="hashtag">#LuxuryLiving</span>
+            <span class="hashtag">#HomeSeller</span>
+            <span class="hashtag">#RealEstateTips</span>
+          </div>
+          <a href="https://www.instagram.com/p/DVcnGrijDE2/" target="_blank" class="reel-link">View Reel &rarr;</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ KEY TRENDS ════════════════════════ -->
+<section style="background: var(--cream);">
+  <div class="container">
+    <div class="section-label">Analysis</div>
+    <h2 class="section-title">Key Trends <em>Identified</em></h2>
+    <p class="section-desc">Patterns emerging from the top-performing real estate Reels that Ellington can leverage.</p>
+
+    <div class="trends-grid">
+      <div class="trend-card">
+        <div class="trend-number">01</div>
+        <div class="trend-title">Cinematic Property Tours</div>
+        <p class="trend-desc">The top 2 reels (5M+ combined views) use sweeping drone footage and cinematic transitions of waterfront/luxury properties. No hard sell — just aspirational visuals with minimal text overlay.</p>
+      </div>
+      <div class="trend-card">
+        <div class="trend-number">02</div>
+        <div class="trend-title">Thought Leadership &amp; Podcasts</div>
+        <p class="trend-desc">Expert interviews and market insights (571K views, highest like-to-view ratio at 2.5%) show audiences crave substance. Positioning as an authority builds long-term trust and engagement.</p>
+      </div>
+      <div class="trend-card">
+        <div class="trend-number">03</div>
+        <div class="trend-title">Cultural Moment Marketing</div>
+        <p class="trend-desc">The Ramadan content (311K views) proves that tying real estate to cultural moments creates emotional resonance. Warm, reflective tone outperforms hard-sell event marketing.</p>
+      </div>
+      <div class="trend-card">
+        <div class="trend-number">04</div>
+        <div class="trend-title">Design-Detail Close-ups</div>
+        <p class="trend-desc">Short, punchy material demos (285K views, highest comment rate) — a coffee spill on premium flooring. Demonstrating quality through micro-moments is highly shareable and comment-worthy.</p>
+      </div>
+      <div class="trend-card">
+        <div class="trend-number">05</div>
+        <div class="trend-title">Celebrity &amp; Lifestyle Association</div>
+        <p class="trend-desc">Home tours of celebrities (176K views) tap into parasocial curiosity. The format — "inside their home" — works even with AI-generated renders of a lifestyle vision.</p>
+      </div>
+      <div class="trend-card">
+        <div class="trend-number">06</div>
+        <div class="trend-title">Educational Myth-Busting</div>
+        <p class="trend-desc">Direct-to-camera financial advice (125K views) works because it flips expectations. "Never put 20% down" hooks people. Contrarian takes on real estate norms drive saves and shares.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ NEW SCRIPTS ════════════════════════ -->
+<section>
+  <div class="container">
+    <div class="section-label">Part Two</div>
+    <h2 class="section-title">New Reel Scripts for <em>Ellington</em></h2>
+    <p class="section-desc">Five original scripts inspired by the trends above, adapted to our design-led, serene brand voice. Ready for production with Kie.ai (veo3).</p>
+
+    <!-- ──── SCRIPT 1 ──── -->
+    <div class="script-card">
+      <div class="script-header">
+        <div>
+          <div class="script-number">Script 01</div>
+          <div class="script-title">The Meriva Collection — <em>A Morning Unfolds</em></div>
+        </div>
+        <div class="script-badges">
+          <span class="badge">Cinematic Tour</span>
+          <span class="badge">60 Seconds</span>
+          <span class="badge">No Voiceover</span>
+        </div>
+      </div>
+      <div class="script-body">
+        <div class="script-section">
+          <div class="script-section-label">Concept</div>
+          <p>A wordless, cinematic journey through a morning at The Meriva Collection on Dubai Islands. Inspired by the top-performing waterfront tour format (#1 and #2 reels), but elevated with our signature serenity. No narration — only ambient sound, natural light, and architecture speaking for itself.</p>
+        </div>
+        <div class="script-section">
+          <div class="script-section-label">Visual Script</div>
+          <div class="script-dialogue">
+            <p><span class="timestamp">0:00–0:05</span> <span class="direction">Black screen. Soft sound of waves. Fade in: pre-dawn light through floor-to-ceiling windows. The ocean is a pale silver.</span></p>
+            <p><span class="timestamp">0:05–0:12</span> <span class="direction">Slow tracking shot along Italian marble flooring. Morning sun creeps across the surface. A single coffee cup sits on a stone counter — untouched, steaming.</span></p>
+            <p><span class="timestamp">0:12–0:22</span> <span class="direction">Cut to: wide shot of the living space. Sheer curtains drift in a sea breeze. Camera pulls back through an open terrace door — revealing the infinity pool and ocean beyond.</span></p>
+            <p><span class="timestamp">0:22–0:35</span> <span class="direction">Drone lifts from the terrace. Slow rise revealing the full Meriva Collection architecture — organic curves, lush landscaping, the island stretching into turquoise water.</span></p>
+            <p><span class="timestamp">0:35–0:45</span> <span class="direction">Golden hour establishing shot — the full development from above. Waves break gently against the shoreline.</span></p>
+            <p><span class="timestamp">0:45–0:55</span> <span class="direction">Cut back to the apartment interior. The coffee cup, now touched. A hand sets it down gently. The ocean glimmers in the background.</span></p>
+            <p><span class="timestamp">0:55–0:60</span> <span class="direction">Fade to warm white. Text appears in Ellington serif: "Where tranquillity shapes your day" — then the Meriva Collection logo. Coming soon to Dubai Islands.</span></p>
+          </div>
+        </div>
+        <div class="script-section">
+          <div class="script-section-label">Audio</div>
+          <p>Ambient only — gentle waves, a distant seabird, the soft clink of porcelain. No music, no voiceover. The silence is the brand.</p>
+        </div>
+        <div class="script-section">
+          <div class="script-section-label">Caption</div>
+          <p>Some mornings don't need words.<br>The Meriva Collection. Coming soon to Dubai Islands.</p>
+        </div>
+        <div class="inspired-by">
+          Inspired by: <a href="https://www.instagram.com/p/DUV5eySkaOl/" target="_blank">@dianagarcialifestyle waterfront tour (3M views)</a> and <a href="https://www.instagram.com/p/DU-uZl5E85d/" target="_blank">@dxb_maverick Dubai lifestyle (2M views)</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ──── SCRIPT 2 ──── -->
+    <div class="script-card">
+      <div class="script-header">
+        <div>
+          <div class="script-number">Script 02</div>
+          <div class="script-title">96% Occupied — <em>The Number That Speaks</em></div>
+        </div>
+        <div class="script-badges">
+          <span class="badge">Thought Leadership</span>
+          <span class="badge">45 Seconds</span>
+          <span class="badge">Voiceover</span>
+        </div>
+      </div>
+      <div class="script-body">
+        <div class="script-section">
+          <div class="script-section-label">Concept</div>
+          <p>Inspired by the podcast/expert format (#3 reel — 571K views, highest engagement ratio). A calm, authoritative voiceover paired with elegant data visualization and property footage. Positions Ellington as the thinking person's developer — substance over spectacle.</p>
+        </div>
+        <div class="script-section">
+          <div class="script-section-label">Visual Script</div>
+          <div class="script-dialogue">
+            <p><span class="timestamp">0:00–0:05</span> <span class="direction">Clean white background. The number "96%" appears in large Ellington serif — gold on white. It breathes for a moment.</span></p>
+            <p><span class="timestamp">VO:</span> "In a market of bold promises, one number tells the truth."</p>
+            <p><span class="timestamp">0:05–0:15</span> <span class="direction">Slow dissolve into real footage: families in an Ellington lobby. Children by a pool. A couple on a balcony at sunset. All warm, lived-in, real.</span></p>
+            <p><span class="timestamp">VO:</span> "96% of every home we've delivered is occupied. Not listed. Not empty. Lived in. Loved."</p>
+            <p><span class="timestamp">0:15–0:25</span> <span class="direction">Architectural details — the curve of a staircase, light falling on textured walls, a carefully placed olive tree in a courtyard.</span></p>
+            <p><span class="timestamp">VO:</span> "Because design isn't decoration. It's how a space makes you feel — every single morning."</p>
+            <p><span class="timestamp">0:25–0:35</span> <span class="direction">Slow aerial of Ellington House in Dubai Hills Estate — lush green, families visible below.</span></p>
+            <p><span class="timestamp">VO:</span> "We don't build to sell. We build to stay."</p>
+            <p><span class="timestamp">0:35–0:45</span> <span class="direction">Fade to warm white. "Ellington Properties" logo. Tagline: "Crafted to be called home."</span></p>
+          </div>
+        </div>
+        <div class="script-section">
+          <div class="script-section-label">Audio</div>
+          <p>Soft, warm voiceover — male or female, calm and measured. Minimal ambient piano underneath. No upbeat music.</p>
+        </div>
+        <div class="script-section">
+          <div class="script-section-label">Caption</div>
+          <p>96% occupancy. Not a sales pitch — a track record.<br>Ellington Properties. Crafted to be called home.</p>
+        </div>
+        <div class="inspired-by">
+          Inspired by: <a href="https://www.instagram.com/p/DUi8DQ8jbAp/" target="_blank">@ahlan.dubai market insights (571K views, 14K likes)</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ──── SCRIPT 3 ──── -->
+    <div class="script-card">
+      <div class="script-header">
+        <div>
+          <div class="script-number">Script 03</div>
+          <div class="script-title">The Detail Test — <em>Wine on Marble</em></div>
+        </div>
+        <div class="script-badges">
+          <span class="badge">Product Demo</span>
+          <span class="badge">15 Seconds</span>
+          <span class="badge">Viral Format</span>
+        </div>
+      </div>
+      <div class="script-body">
+        <div class="script-section">
+          <div class="script-section-label">Concept</div>
+          <p>Directly inspired by the coffee-spill reel (#5 — 285K views, highest comment count). A short, satisfying "will it stain?" moment that showcases Ellington's material quality. Ultra-shareable, comment-bait format that proves craftsmanship through a micro-moment rather than telling you about it.</p>
+        </div>
+        <div class="script-section">
+          <div class="script-section-label">Visual Script</div>
+          <div class="script-dialogue">
+            <p><span class="timestamp">0:00–0:03</span> <span class="direction">Extreme close-up: a glass of red wine on pristine white marble. Beautiful, warm lighting. You can see the grain of the stone.</span></p>
+            <p><span class="timestamp">0:03–0:06</span> <span class="direction">The glass tips — in slow motion. Red wine pours across the marble surface. Dramatic. Almost painful to watch.</span></p>
+            <p><span class="timestamp">0:06–0:10</span> <span class="direction">A hand enters frame with a soft cloth. One gentle wipe. The marble is flawless again. Not a trace.</span></p>
+            <p><span class="timestamp">0:10–0:15</span> <span class="direction">Camera pulls back to reveal: this marble is a kitchen island in an Ellington apartment. Panoramic ocean view behind it. Text overlay in elegant serif: "Craftsmanship you can live with." Ellington logo.</span></p>
+          </div>
+        </div>
+        <div class="script-section">
+          <div class="script-section-label">Audio</div>
+          <p>ASMR-style: the clink of the glass, the pour of the wine, the soft wipe. One gentle piano note at the reveal. That's it.</p>
+        </div>
+        <div class="script-section">
+          <div class="script-section-label">Caption</div>
+          <p>Life happens. Stains don't.<br>Craftsmanship you can live with. Ellington Properties.</p>
+        </div>
+        <div class="inspired-by">
+          Inspired by: <a href="https://www.instagram.com/p/DUtDEtnDJEo/" target="_blank">@ciotdetroit coffee spill demo (285K views, 218 comments)</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ──── SCRIPT 4 ──── -->
+    <div class="script-card">
+      <div class="script-header">
+        <div>
+          <div class="script-number">Script 04</div>
+          <div class="script-title">Iftar at The Sanctuary — <em>A Table Set by Light</em></div>
+        </div>
+        <div class="script-badges">
+          <span class="badge">Cultural Moment</span>
+          <span class="badge">30 Seconds</span>
+          <span class="badge">Ramadan</span>
+        </div>
+      </div>
+      <div class="script-body">
+        <div class="script-section">
+          <div class="script-section-label">Concept</div>
+          <p>Inspired by the Ramadan content (#4 — 311K views). Instead of a sales event, we show a quiet, intimate iftar moment inside a Sanctuary villa at MBR City. No branding until the end. Pure emotion, pure lifestyle. Tapping into the cultural moment with our signature restraint.</p>
+        </div>
+        <div class="script-section">
+          <div class="script-section-label">Visual Script</div>
+          <div class="script-dialogue">
+            <p><span class="timestamp">0:00–0:05</span> <span class="direction">Dusk light through tall windows. A long dining table is set — dates, water, warm dishes. Candles flicker. Everything is golden.</span></p>
+            <p><span class="timestamp">0:05–0:12</span> <span class="direction">Close-ups: hands breaking bread. Steam rising from a dish. A child's hand reaching for a date. Laughter just out of frame.</span></p>
+            <p><span class="timestamp">0:12–0:20</span> <span class="direction">Wide shot: the family at the table. Behind them, floor-to-ceiling windows frame the MBR City skyline at maghrib — the sky a deep amber and violet.</span></p>
+            <p><span class="timestamp">0:20–0:27</span> <span class="direction">The camera drifts through the villa — past the courtyard garden, past the reflecting pool, landing on the view of the lagoon at dusk.</span></p>
+            <p><span class="timestamp">0:27–0:30</span> <span class="direction">Soft fade. Text in Ellington serif italic: "Where every gathering feels sacred." The Sanctuary, MBR City. Ellington Properties.</span></p>
+          </div>
+        </div>
+        <div class="script-section">
+          <div class="script-section-label">Audio</div>
+          <p>Distant call to prayer (respectful, ambient). Soft sounds of family — quiet conversation, the clink of plates. No music overlay. Authentic warmth.</p>
+        </div>
+        <div class="script-section">
+          <div class="script-section-label">Caption</div>
+          <p>The most beautiful table is the one surrounded by the people you love.<br>Ramadan Kareem from The Sanctuary, MBR City.</p>
+        </div>
+        <div class="inspired-by">
+          Inspired by: <a href="https://www.instagram.com/p/DVfWj2vDDqk/" target="_blank">@nyla_usha Ramadan nights in Dubai (311K views, 8K likes)</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ──── SCRIPT 5 ──── -->
+    <div class="script-card">
+      <div class="script-header">
+        <div>
+          <div class="script-number">Script 05</div>
+          <div class="script-title">What AED 750K Looks Like — <em>Upper House, JLT</em></div>
+        </div>
+        <div class="script-badges">
+          <span class="badge">Educational</span>
+          <span class="badge">45 Seconds</span>
+          <span class="badge">Myth-Busting</span>
+        </div>
+      </div>
+      <div class="script-body">
+        <div class="script-section">
+          <div class="script-section-label">Concept</div>
+          <p>Inspired by the contrarian finance tip format (#10 — 125K views). Flips the expectation of "luxury = unattainable" by showing what an entry-level Ellington property actually looks like. Direct, informative, slightly provocative — but delivered with our calm, confident tone rather than hard-sell energy.</p>
+        </div>
+        <div class="script-section">
+          <div class="script-section-label">Visual Script</div>
+          <div class="script-dialogue">
+            <p><span class="timestamp">0:00–0:05</span> <span class="direction">Text on screen (clean white background, Ellington serif): "You can't afford design-led luxury in Dubai." A pause. Then it gently crosses out, replaced by: "You might be surprised."</span></p>
+            <p><span class="timestamp">0:05–0:15</span> <span class="direction">Camera enters Upper House, JLT. Slow walk-through: engineered oak flooring, European kitchen fixtures, floor-to-ceiling windows framing the JLT skyline.</span></p>
+            <p><span class="timestamp">VO:</span> "This is Upper House by Ellington. Italian kitchens. Engineered oak. Views you'd expect at three times the price."</p>
+            <p><span class="timestamp">0:15–0:25</span> <span class="direction">The gym, the pool deck, the lobby. Each space shot with the same care as a penthouse — because it is designed with the same care.</span></p>
+            <p><span class="timestamp">VO:</span> "Award-winning design isn't reserved for the few. Starting from 750 thousand dirhams. With a 70/30 payment plan."</p>
+            <p><span class="timestamp">0:25–0:35</span> <span class="direction">Final shot: a young professional on the balcony at sunset. Coffee in hand. The city glows below.</span></p>
+            <p><span class="timestamp">VO:</span> "This is what design-led living actually looks like."</p>
+            <p><span class="timestamp">0:35–0:45</span> <span class="direction">End card: "Upper House, JLT. Starting AED 750K. 70/30 Payment Plan. Handover Q1 2026." Ellington logo.</span></p>
+          </div>
+        </div>
+        <div class="script-section">
+          <div class="script-section-label">Audio</div>
+          <p>Warm, confident voiceover. Gentle ambient music — modern, minimal. The tone is inviting, not salesy.</p>
+        </div>
+        <div class="script-section">
+          <div class="script-section-label">Caption</div>
+          <p>Luxury doesn't have to mean unreachable.<br>Upper House, JLT. From AED 750K. 70/30 payment plan.<br>Link in bio for floor plans.</p>
+        </div>
+        <div class="inspired-by">
+          Inspired by: <a href="https://www.instagram.com/p/DVcnGrijDE2/" target="_blank">@lorilee.santos myth-busting finance tips (125K views)</a> and <a href="https://www.instagram.com/p/DUnxn5MjbFk/" target="_blank">@sheeraz Selling Dubai format (164K views)</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════════ PRODUCTION NOTES ════════════════════════ -->
+<section style="background: var(--cream);">
+  <div class="container">
+    <div class="section-label">Production</div>
+    <h2 class="section-title">Next <em>Steps</em></h2>
+    <p class="section-desc">How to bring these scripts to life using our existing tools.</p>
+
+    <div class="trends-grid">
+      <div class="trend-card">
+        <div class="trend-number">01</div>
+        <div class="trend-title">Generate with Kie.ai</div>
+        <p class="trend-desc">Scripts 1, 3, and 4 are ideal for Kie.ai veo3 video generation. Use brand reference images as style guides. Start with Script 3 (15 seconds, simplest execution, highest viral potential).</p>
+      </div>
+      <div class="trend-card">
+        <div class="trend-number">02</div>
+        <div class="trend-title">Prioritize by Impact</div>
+        <p class="trend-desc"><strong>Quick win:</strong> Script 3 (Wine on Marble) — 15 sec, comment-bait, shareable.<br><strong>Timely:</strong> Script 4 (Ramadan Iftar) — cultural relevance now.<br><strong>Brand builder:</strong> Script 2 (96% Occupied) — authority positioning.</p>
+      </div>
+      <div class="trend-card">
+        <div class="trend-number">03</div>
+        <div class="trend-title">Hashtag Strategy</div>
+        <p class="trend-desc">Top-performing tags from research: #DubaiRealEstate, #LuxuryLiving, #DubaiLifestyle. Combine with branded: #EllingtonProperties, #TheMerivaCollection, #DesignLedLiving, #CraftedToBeCalledHome.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ FOOTER ════════════════════════ -->
+<footer class="footer">
+  <div class="footer-brand">Ellington Properties</div>
+  <p>Marketing Intelligence Report &middot; March 10, 2026 &middot; Generated via Apify + Claude</p>
+</footer>
+
+</body>
+</html>
